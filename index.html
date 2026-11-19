@@ -773,6 +773,7 @@ var ORIG_NAMES = {};
 
 function loadJSON(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch(e) { return {}; } }
 function saveJSON(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} }
+function kgNum(v) { return parseFloat(String(v).replace(',', '.')); }
 
 function ytLink(name) { return 'https://www.youtube.com/results?search_query=' + encodeURIComponent(name + ' proper form'); }
 
@@ -818,7 +819,7 @@ function enhanceAll() {
     if (weights[id] != null) kg.value = weights[id];
     kg.addEventListener('change', function() {
       var w = loadJSON(WKEY);
-      var v = kg.value.trim();
+      var v = kg.value.trim().replace(',', '.'); kg.value = v;
       if (v === '') { delete w[id]; } else { w[id] = v; }
       saveJSON(WKEY, w);
       renderLast(row);
@@ -922,7 +923,7 @@ function enhanceOne(row) {
   if (w0[id] != null) kg.value = w0[id];
   kg.addEventListener('change', function() {
     var w = loadJSON(WKEY);
-    var v = kg.value.trim();
+    var v = kg.value.trim().replace(',', '.'); kg.value = v;
     if (v === '') { delete w[id]; } else { w[id] = v; }
     saveJSON(WKEY, w);
     renderLast(row);
@@ -974,7 +975,7 @@ function renderLast(row) {
   var prevId = 'w' + (wk - 1) + '-' + slot;
   el.textContent = ''; el.innerHTML = '';
   if (wk > 1 && w[prevId] != null && ORIG_NAMES[prevId] === ORIG_NAMES[id]) {
-    var prev = parseFloat(w[prevId]), cur = parseFloat(w[id]);
+    var prev = kgNum(w[prevId]), cur = kgNum(w[id]);
     var html = 'Last wk: ' + w[prevId] + 'kg';
     if (!isNaN(cur) && !isNaN(prev)) {
       if (cur > prev) html += ' <span class="up">▲ +' + (cur - prev) + '</span>';
@@ -992,7 +993,7 @@ function collectHistory() {
   Object.keys(w).forEach(function(id) {
     var row = document.querySelector('.exercise[data-id="' + id + '"]');
     var name = row ? row.querySelector('.ex-name').textContent.trim() : (ORIG_NAMES[id] || id);
-    var kg = parseFloat(w[id]);
+    var kg = kgNum(w[id]);
     if (isNaN(kg) || kg <= 0) return;
     if (!byName[name]) byName[name] = [];
     byName[name].push({ w: weekNum(id), kg: kg });
@@ -1036,7 +1037,7 @@ function closeProgress() { document.getElementById('progressModal').classList.re
 /* ---- sync to Instinct ---- */
 function buildLogText() {
   var w = loadJSON(WKEY);
-  var ids = Object.keys(w).filter(function(id){ return w[id] !== '' && w[id] != null && parseFloat(w[id]) > 0; });
+  var ids = Object.keys(w).filter(function(id){ return w[id] !== '' && w[id] != null && kgNum(w[id]) > 0; });
   if (!ids.length) return '';
   ids.sort(function(a,b){ return weekNum(a) - weekNum(b) || a.localeCompare(b); });
   var lines = ['Workout log - 4-Week Programme (' + new Date().toISOString().slice(0,10) + ')'];
@@ -1196,4 +1197,4 @@ enhanceAll();
 </script>
 
 </body>
-</html>
+ </html>
