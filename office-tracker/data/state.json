@@ -1,0 +1,22 @@
+{
+ "rmb-office-check:practice": {
+  "marks": {
+   "2026-12-14": {
+    "recons-rowan-naidoo": {
+     "s": "here",
+     "t": "16:29"
+    }
+   }
+  },
+  "sched": {},
+  "log": [
+   {
+    "at": "2026-12-09T14:29:03.275Z",
+    "d": "2026-12-14",
+    "id": "recons-rowan-naidoo",
+    "a": "in"
+   }
+  ],
+  "updated": "2026-12-09T14:29:03.275Z"
+ }
+}
