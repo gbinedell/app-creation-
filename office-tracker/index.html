@@ -1,1 +1,26 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Office Check</title></head><body style="font-family:sans-serif;padding:32px"><p>This page is private. Ask Greg for the private link.</p></body></html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Office Check">
+<title>Office Check</title>
+<link rel="apple-touch-icon" href="1-apple-touch-icon.png">
+<link rel="icon" type="image/png" href="1-apple-touch-icon.png">
+<style>html,body{margin:0;height:100%;background:#0b0b0b}iframe{border:0;width:100%;height:100%;display:block}#m{color:#fff;font-family:-apple-system,sans-serif;padding:32px}</style>
+</head><body>
+<div id="m">This page is private. Ask Greg for the private link.</div>
+<script>
+(function () {
+  var BASE = "https://script.google.com/macros/s/AKfycbxUigwnYHDtlSWDZxBoz0kfqFajq8DVlxwfgUZruiUUdhcFiGcY7evO7Am8Qw615g1W/exec";
+  var k = new URLSearchParams(location.search).get("k") || new URLSearchParams(location.hash.slice(1)).get("k");
+  try { if (k) localStorage.setItem("oc:k", k); else k = localStorage.getItem("oc:k"); } catch (e) {}
+  if (!k) return;
+  document.getElementById("m").remove();
+  var f = document.createElement("iframe");
+  f.src = BASE + "?k=" + encodeURIComponent(k);
+  document.body.appendChild(f);
+})();
+</script>
+</body></html>
