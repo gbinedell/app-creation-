@@ -142,7 +142,7 @@
   <div class="card" id="weekCard">
     <div class="head"><div><div class="title">Week view</div><div class="sub" id="weekSub"></div></div><span class="chev">▶</span></div>
     <div class="body"><div class="weekgrid"><table id="weekTable"></table></div>
-      <div class="note">✓ in office · <b style="color:var(--purple)">W</b> work from home · <b style="color:var(--amber)">L</b> leave · <b style="color:var(--red)">✗</b> expected but not confirmed · – weekend / holiday</div>
+      <div class="note">✓ in office · <b style="color:var(--purple)">W</b> work from home · <b style="color:var(--amber)">L</b> leave · <b style="color:var(--red)">✗</b> expected but not confirmed · ? today, not checked yet · – weekend / holiday</div>
     </div>
   </div>
 
@@ -439,7 +439,7 @@ function renderWeek(){
           const rec=state.days[k];
           if(c.am===true||c.pm===true) pill='<span class="pill office">✓</span>';
           else if(rec && (k<dkey(new Date())||rec.submitted)) pill='<span class="pill missing">✗</span>';
-          else if(k===dkey(new Date())) pill='<span class="pill office">?</span>';
+          else if(k===dkey(new Date())) pill='<span class="pill off">?</span>';
           else pill='<span class="pill none">·</span>';
         }
       }
