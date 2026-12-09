@@ -108,6 +108,7 @@ button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
 .brand { border-bottom: 1px solid var(--ink-line); }
 .brand .in { display: flex; align-items: center; gap: 18px; padding-top: 9px; padding-bottom: 9px; }
 .brand img { height: 40px; width: auto; display: block; border-radius: 9px; image-rendering: auto; }
+@media (max-width: 700px) { .hdr { padding-top: calc(env(safe-area-inset-top) + 26px); } }
 body, .hdr { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
 .hdr, .hdr * { -webkit-backface-visibility: visible; filter: none; }
 .ttl { border-left: 1px solid var(--ink-line); padding-left: 18px; line-height: 1.2; }
