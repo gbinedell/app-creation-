@@ -1,26 +1,1072 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="apple-mobile-web-app-title" content="Office Check">
-<title>Office Check</title>
-<link rel="apple-touch-icon" href="1-apple-touch-icon.png?v=3">
-<link rel="icon" type="image/png" href="1-apple-touch-icon.png?v=3">
-<style>html,body{margin:0;height:100%;background:#0b0b0b;color:#fff;font-family:-apple-system,sans-serif}#m{padding:40px 28px;text-align:center}img{width:96px;height:96px;border-radius:22px}a.b{display:inline-block;margin-top:18px;background:#FA9D1E;color:#111;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none}p{color:#bbb;line-height:1.5}</style>
-</head><body>
-<div id="m">This page is private. Ask Greg for the private link.</div>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Office Check | RMB COO Operations</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
 <script>
-(function () {
-  var BASE = "https://script.google.com/macros/s/AKfycbxUigwnYHDtlSWDZxBoz0kfqFajq8DVlxwfgUZruiUUdhcFiGcY7evO7Am8Qw615g1W/exec";
-  var k = new URLSearchParams(location.search).get("k") || new URLSearchParams(location.hash.slice(1)).get("k");
-  try { if (k) localStorage.setItem("oc:k", k); else k = localStorage.getItem("oc:k"); } catch (e) {}
-  if (!k) return;
-  var url = BASE + "?k=" + encodeURIComponent(k);
-  var standalone = window.navigator.standalone === true || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
-  if (standalone) { document.getElementById("m").textContent = "Opening..."; location.replace(url); return; }
-  document.getElementById("m").innerHTML = '<img src="1-apple-touch-icon.png?v=3" alt=""><h2>Office Check</h2><p>To get the lion icon: tap Share, then Add to Home Screen, while you are on this page.</p><a class="b" href="' + url + '">Open now</a>';
-})();
+  (() => {
+    const param = new URLSearchParams(window.location.search).get("scoutTheme");
+    const theme =
+      param || "light";
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
 </script>
-</body></html>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+  /* RMB brand layer, matching the other COO Operations pages */
+  --ink: #0c0c0d;
+  --ink-2: #161719;
+  --ink-3: #222327;
+  --ink-line: #2c2e33;
+  --ink-text: #f3f3f3;
+  --ink-muted: #9b9da3;
+  --amber: #FA9D1E;
+  --amber-2: #FFC72A;
+  --teal: #009999;
+  --ok: #1CA345;
+  --bad: #C0272D;
+  --ok-soft: rgba(28, 163, 69, 0.08);
+  --bad-soft: rgba(192, 39, 45, 0.06);
+  --tile: #ffffff;
+  --tile-line: #e7e3db;
+  --lift: 0 0 2px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.14);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+  --ok: #3fca6b;
+  --bad: #ef5a5f;
+  --ok-soft: rgba(63, 202, 107, 0.12);
+  --bad-soft: rgba(239, 90, 95, 0.12);
+  --tile: #2f2f2f;
+  --tile-line: #444444;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--cp-bg); color: var(--cp-text); font-family: "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+.hide { display: none !important; }
+.in { max-width: 1360px; margin: 0 auto; padding-left: 28px; padding-right: 28px; }
+
+/* ---------- header ---------- */
+.hdr { position: relative; z-index: 30; background: var(--ink); color: var(--ink-text); border-bottom: 3px solid var(--amber); }
+.brand { border-bottom: 1px solid var(--ink-line); }
+.brand .in { display: flex; align-items: center; gap: 18px; padding-top: 9px; padding-bottom: 9px; }
+.brand img { height: 40px; width: 40px; display: block; border-radius: 9px; image-rendering: auto; }
+body, .hdr { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+.hdr, .hdr * { -webkit-backface-visibility: visible; filter: none; }
+.ttl { border-left: 1px solid var(--ink-line); padding-left: 18px; line-height: 1.2; }
+.ttl b { display: block; font-size: 16px; letter-spacing: .01em; white-space: nowrap; }
+.ttl span { font-size: 12px; color: var(--ink-muted); }
+.views { margin-left: auto; display: flex; background: var(--ink-2); border: 1px solid var(--ink-line); border-radius: 999px; padding: 3px; }
+.views button { border: 0; background: none; color: var(--ink-muted); padding: 6px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; transition: color .15s, background .15s; }
+.views button:hover { color: var(--ink-text); }
+.views button.on { background: var(--amber); color: #111111; }
+.savebtn { background: var(--amber); color: #111; border: 0; border-radius: 999px; padding: 8px 16px; font: inherit; font-weight: 700; font-size: 13px; cursor: pointer; flex: none; }
+.savebtn:active { transform: scale(.97); }
+.savebtn.busy { opacity: .6; }
+.saved { font-size: 12px; color: var(--ink-muted); display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.saved::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--ok); }
+.saved.idle::before { background: var(--ink-muted); }
+.saved.warn { color: var(--amber-2); } .saved.warn::before { background: var(--amber-2); }
+.menu { position: relative; }
+.iconbtn { width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--ink-line); background: var(--ink-2); color: var(--ink-text); display: grid; place-items: center; padding: 0; }
+.iconbtn:hover { border-color: #4a4d53; }
+.iconbtn svg { width: 17px; height: 17px; }
+.menu-pop { position: absolute; right: 0; top: calc(100% + 8px); background: var(--cp-surface); color: var(--cp-text); border: 1px solid var(--cp-border); border-radius: 12px; box-shadow: var(--cp-shadow); width: 250px; padding: 6px; display: none; z-index: 5; }
+.menu-pop.open { display: block; }
+.menu-pop button { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 8px 10px; border-radius: 8px; font-size: 13.5px; font-weight: 600; }
+.menu-pop button:hover { background: var(--cp-surface-soft); }
+.menu-pop small { display: block; color: var(--cp-text-muted); font-size: 11.5px; font-weight: 400; }
+.menu-pop hr { border: 0; border-top: 1px solid var(--cp-border); margin: 4px 0; }
+
+.dayhead .in.row { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding-top: 18px; }
+.eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--amber); }
+.dnav { display: flex; align-items: center; gap: 12px; margin-top: 4px; }
+.dnav h1 { margin: 0; font-size: 32px; font-weight: 800; letter-spacing: -.01em; line-height: 1.1; min-width: 360px; }
+.arrow { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--ink-line); background: var(--ink-2); color: var(--ink-text); font-size: 18px; line-height: 1; display: grid; place-items: center; padding: 0 0 2px; }
+.arrow:hover:not(:disabled) { border-color: var(--amber); color: var(--amber); }
+.arrow:disabled { opacity: .3; cursor: default; }
+.todaybtn { border: 1px solid var(--amber); color: var(--amber); background: transparent; border-radius: 999px; padding: 6px 15px; font-weight: 700; font-size: 13px; }
+.todaybtn:hover, .todaybtn.on { background: var(--amber); color: #111111; }
+.count { text-align: right; }
+.count .big { display: flex; align-items: baseline; justify-content: flex-end; gap: 8px; }
+.count .big b { font-size: 46px; font-weight: 800; color: var(--amber); line-height: .95; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.count .big span { color: var(--ink-muted); font-size: 15px; font-weight: 600; }
+.hbar { width: 280px; height: 6px; border-radius: 3px; background: var(--ink-3); overflow: hidden; display: flex; margin: 9px 0 6px auto; }
+.hbar i { display: block; height: 100%; transition: width .45s ease; }
+.hmeta { font-size: 12.5px; color: var(--ink-muted); }
+.hmeta b { color: var(--ink-text); font-weight: 600; }
+.timeline { display: flex; gap: 22px; overflow-x: auto; padding-top: 16px; padding-bottom: 18px; scrollbar-width: none; }
+.timeline::-webkit-scrollbar { display: none; }
+.wk { display: flex; flex-direction: column; gap: 7px; }
+.wk-l { font-size: 10.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-muted); white-space: nowrap; }
+.wk-d { display: flex; gap: 6px; }
+.d { width: 50px; height: 60px; border-radius: 12px; border: 1px solid var(--ink-line); background: var(--ink-2); color: var(--ink-text); display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; padding: 0 0 6px; transition: border-color .15s, background .15s; }
+.d .w { font-size: 10px; font-weight: 700; letter-spacing: .1em; color: var(--ink-muted); text-transform: uppercase; }
+.d .n { font-size: 19px; font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.d .p { position: absolute; left: 9px; right: 9px; bottom: 7px; height: 3px; border-radius: 2px; background: var(--ink-3); overflow: hidden; display: flex; }
+.d .p i { display: block; height: 100%; }
+.d:hover { border-color: #4a4d53; }
+.d.today { border-color: var(--amber); }
+.d.today .w { color: var(--amber); }
+.d.sel { background: var(--amber); border-color: var(--amber); color: #111111; }
+.d.sel .w { color: #4a2f00; }
+.d.sel .p { background: rgba(0,0,0,.16); }
+.d.hol { background: transparent; border-style: dashed; color: #5d6066; cursor: default; }
+.d.hol .w { color: #5d6066; }
+.hdr.compact { position: fixed; top: 0; left: 0; right: 0; }
+html { overflow-anchor: none; }
+.hdr.compact .timeline, .hdr.compact .eyebrow { display: none; }
+.hdr.compact .dayhead .in.row { padding-top: 10px; padding-bottom: 12px; align-items: center; }
+.hdr.compact .dnav { margin-top: 0; }
+.hdr.compact .dnav h1 { font-size: 21px; min-width: 260px; }
+.hdr.compact .count .big b { font-size: 26px; }
+.hdr.compact .hbar { margin: 6px 0 0 auto; }
+.hdr.compact .hmeta { display: none; }
+
+/* ---------- board ---------- */
+main.wrap { padding-top: 24px; padding-bottom: 80px; }
+.notice { display: flex; gap: 14px; align-items: center; background: var(--cp-surface); border: 1px solid var(--cp-border); border-left: 4px solid var(--amber); border-radius: 12px; padding: 12px 16px; margin-bottom: 18px; box-shadow: var(--lift); font-size: 13.5px; }
+.notice b { font-weight: 700; }
+.notice span { flex: 1; }
+.notice .btn { flex: none; }
+.hint { margin: 0 0 12px; font-size: 13px; color: var(--cp-text-muted); }
+.team { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; box-shadow: var(--lift); margin-bottom: 16px; overflow: hidden; position: relative; }
+.team-h { display: flex; align-items: center; gap: 16px; padding: 15px 20px 14px; position: relative; }
+.team-h::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--cp-border); }
+.team-h .bar { position: absolute; left: 0; bottom: 0; height: 2px; background: var(--ok); transition: width .45s ease; z-index: 1; }
+.tn { display: flex; align-items: center; gap: 11px; min-width: 0; }
+.sw { width: 12px; height: 12px; border-radius: 4px; background: var(--tc); flex: none; }
+.tn h2 { margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -.005em; }
+.tn .sub { font-size: 12.5px; color: var(--cp-text-muted); white-space: nowrap; }
+.allin-badge { display: none; align-items: center; gap: 5px; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--ok); background: var(--ok-soft); border-radius: 999px; padding: 3px 10px 3px 8px; }
+.allin-badge svg { width: 13px; height: 13px; stroke: var(--ok); }
+.team.complete .allin-badge { display: inline-flex; }
+.tstat { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+.tstat .num { text-align: right; line-height: 1.1; }
+.tstat .num b { font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.tstat .num span { display: block; font-size: 11.5px; color: var(--cp-text-muted); }
+.mring { width: 36px; height: 36px; transform: rotate(-90deg); flex: none; }
+.mring circle { fill: none; stroke-width: 5; }
+.mring .bg { stroke: var(--cp-surface-soft); }
+.mring .fg { stroke: var(--ok); stroke-linecap: round; transition: stroke-dashoffset .45s ease; }
+.tickall { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--cp-border); background: var(--cp-surface); border-radius: 999px; padding: 6px 13px 6px 10px; font-size: 12.5px; font-weight: 700; color: var(--cp-text-muted); }
+.tickall svg { width: 14px; height: 14px; stroke: currentColor; }
+.tickall:hover { color: var(--ok); border-color: var(--ok); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 10px; padding: 16px 20px 18px; }
+.grp { grid-column: 1 / -1; font-size: 10.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--cp-text-soft); margin: 4px 0 -3px; display: flex; align-items: center; gap: 10px; }
+.grp::after { content: ""; flex: 1; height: 1px; background: var(--cp-border); }
+.grp:first-child { margin-top: 0; }
+.tile { position: relative; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 58px; text-align: left; background: var(--tile); border: 1px solid var(--tile-line); border-radius: 12px; padding: 9px 12px 9px 9px; transition: border-color .15s, background .15s, transform .08s; -webkit-tap-highlight-color: transparent; touch-action: manipulation; user-select: none; }
+.tile:active:not(:disabled) { transform: scale(.985); }
+.tile:disabled { cursor: default; }
+.t-av { width: 38px; height: 38px; border-radius: 50%; flex: none; display: grid; place-items: center; font-weight: 700; font-size: 12.5px; color: var(--cp-text); background: color-mix(in srgb, var(--tc) 14%, var(--cp-surface)); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--tc) 55%, transparent); }
+.t-txt { flex: 1; min-width: 0; }
+.t-name { display: block; font-weight: 600; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.t-meta { display: block; font-size: 12px; color: var(--cp-text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.t-ck { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--cp-border); display: grid; place-items: center; flex: none; transition: background .15s, border-color .15s; }
+.t-ck svg { grid-area: 1 / 1; width: 15px; height: 15px; stroke: #ffffff; opacity: 0; transition: opacity .12s; }
+@media (hover: hover) {
+  .tile:hover:not(:disabled) { border-color: var(--cp-border-strong); }
+  .tile:hover:not(:disabled):not(.st-here):not(.st-out) .t-ck { border-color: var(--ok); }
+  .tile:hover:not(:disabled):not(.st-here):not(.st-out) .t-ck svg.c { opacity: .85; stroke: var(--ok); }
+}
+.st-here { background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 40%, transparent); }
+.st-here .t-ck { background: var(--ok); border-color: var(--ok); animation: pop .3s ease; }
+.st-here .t-ck svg.c { opacity: 1; stroke: #ffffff; }
+.st-here .t-meta { color: var(--ok); font-weight: 600; }
+.st-out { background: var(--bad-soft); border-color: color-mix(in srgb, var(--bad) 38%, transparent); }
+.st-out .t-ck { background: var(--bad); border-color: var(--bad); }
+.st-out .t-ck svg.x { opacity: 1; }
+.st-out .t-meta, .st-missed .t-meta { color: var(--bad); font-weight: 600; }
+.st-missed { border-style: dashed; border-color: color-mix(in srgb, var(--bad) 55%, transparent); }
+.st-future .t-ck { border-style: dashed; }
+.st-allowed { border-style: dashed; border-color: var(--cp-border-strong); }
+.st-allowed .t-meta { color: var(--cp-text-muted); font-weight: 600; }
+@keyframes pop { 0% { transform: scale(.75); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
+.away { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 11px 20px 13px; border-top: 1px dashed var(--cp-border); background: var(--cp-bg-elevated); }
+.away-l { font-size: 10.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--cp-text-soft); margin-right: 6px; }
+.ac { cursor: default; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--cp-border); background: var(--cp-surface); border-radius: 999px; padding: 3px 10px 3px 8px; font-size: 12.5px; font-weight: 600; }
+.ac em { font-style: normal; font-weight: 500; font-size: 11.5px; color: var(--cp-text-muted); }
+.dot { width: 8px; height: 8px; border-radius: 50%; flex: none; display: inline-block; }
+.k-L { --kc: #3B6E8F; } .k-S { --kc: var(--bad); } .k-A { --kc: #8a8d93; } .k-N { --kc: transparent; } .k-O { --kc: var(--ok); }
+html[data-theme="dark"] .k-L { --kc: #7fb0d4; }
+.dot { background: var(--kc); }
+.k-N .dot, .dot.k-N { box-shadow: inset 0 0 0 1.5px var(--cp-border-strong); }
+.team.nobody .team-h::after { display: none; }
+.team.nobody .tn .sub { color: var(--cp-text-soft); }
+.empty { text-align: center; padding: 56px 24px; background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; box-shadow: var(--lift); }
+.empty .ico { width: 54px; height: 54px; border-radius: 50%; background: var(--ink); color: var(--amber); display: grid; place-items: center; margin: 0 auto 14px; }
+.empty .ico svg { width: 24px; height: 24px; }
+.empty h2 { margin: 0 0 6px; font-size: 22px; }
+.empty p { margin: 0 0 18px; color: var(--cp-text-muted); }
+.btn { border: 1px solid var(--cp-border); background: var(--cp-surface); border-radius: 999px; padding: 7px 16px; font-weight: 700; font-size: 13px; }
+.btn:hover { border-color: var(--cp-border-strong); }
+.btn.dark { background: var(--ink); border-color: var(--ink); color: #ffffff; }
+html[data-theme="dark"] .btn.dark { background: var(--amber); border-color: var(--amber); color: #111111; }
+.burst { position: absolute; right: 120px; top: 24px; width: 0; height: 0; pointer-events: none; z-index: 3; }
+.burst i { position: absolute; width: 6px; height: 6px; border-radius: 2px; animation: fly .9s cubic-bezier(.2,.7,.3,1) forwards; }
+@keyframes fly { to { transform: translate(var(--x), var(--y)) rotate(200deg); opacity: 0; } }
+/* ---------- segmented control ---------- */
+.lseg { display: inline-flex; flex-wrap: wrap; gap: 2px; background: var(--cp-surface-soft); border: 1px solid var(--cp-border); border-radius: 12px; padding: 3px; }
+.lseg button { border: 0; background: none; border-radius: 9px; padding: 6px 13px; font-size: 13px; font-weight: 600; color: var(--cp-text-muted); }
+.lseg button:hover:not(:disabled) { color: var(--cp-text); }
+.lseg button:disabled { opacity: .4; cursor: default; }
+.lseg button.on { background: var(--cp-surface); color: var(--cp-text); box-shadow: var(--lift); }
+.lseg button.g.on { background: var(--ok); color: #ffffff; }
+.lseg button.r.on { background: var(--bad); color: #ffffff; }
+
+/* ---------- report ---------- */
+.rep-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+.rep-head h1 { margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -.01em; }
+.rep-head p { margin: 2px 0 0; color: var(--cp-text-muted); }
+.tools { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.tool { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; border: 1px solid var(--cp-border); background: var(--cp-surface); border-radius: 999px; padding: 7px 14px 7px 12px; font-size: 13px; font-weight: 700; }
+.tool svg { width: 15px; height: 15px; stroke: currentColor; }
+.tool:hover { border-color: var(--cp-border-strong); }
+.tool.dark { background: var(--ink); border-color: var(--ink); color: #ffffff; }
+.hero { background: var(--ink); color: var(--ink-text); border-radius: 18px; padding: 28px 32px; display: flex; align-items: center; gap: 40px; position: relative; overflow: hidden; border-bottom: 4px solid var(--amber); }
+.hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 100% 0%, rgba(250,157,30,.20), transparent 42%); pointer-events: none; }
+.hero .pct small { display: block; font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-muted); }
+.hero .pct b { display: block; font-size: 84px; font-weight: 800; color: var(--amber); line-height: .95; letter-spacing: -.03em; margin-top: 6px; }
+.hs { display: flex; flex: 1; gap: 0; position: relative; flex-wrap: wrap; }
+.hs div { flex: 1; min-width: 140px; padding: 4px 22px; border-left: 1px solid var(--ink-line); }
+.hs b { display: block; font-size: 30px; font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.hs span { font-size: 12.5px; color: var(--ink-muted); }
+.hs .ok b { color: #4fd57a; } .hs .bad b { color: #ff6b70; } .hs .txt b { font-size: 18px; padding-top: 8px; }
+.rs { margin-top: 32px; }
+.rs h2 { margin: 0 0 2px; font-size: 19px; font-weight: 800; }
+.rs .h { margin: 0 0 14px; font-size: 13px; color: var(--cp-text-muted); }
+.podium { display: grid; grid-template-columns: 1fr 1.15fr 1fr; gap: 16px; align-items: end; }
+@media (max-width: 900px) { .podium { grid-template-columns: 1fr !important; } .pod.r1 { order: -1; } }
+.pod { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; box-shadow: var(--lift); text-align: center; padding: 24px 18px 18px; position: relative; overflow: hidden; }
+.pod::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--bad); opacity: .45; }
+.pod.r1 { padding-top: 30px; }
+.pod.r1::before { opacity: 1; height: 5px; }
+.pod .rk { font-size: 11px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--bad); }
+.av { border-radius: 50%; display: grid; place-items: center; font-weight: 700; color: var(--cp-text); background: color-mix(in srgb, var(--tc) 14%, var(--cp-surface)); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--tc) 55%, transparent); flex: none; }
+.pod .av { width: 64px; height: 64px; font-size: 19px; margin: 12px auto 10px; background: var(--bad-soft); box-shadow: inset 0 0 0 2.5px var(--bad); }
+.pod.r1 .av { width: 80px; height: 80px; font-size: 23px; }
+.pod h3 { margin: 0; font-size: 17px; }
+.pod .tm { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--cp-text-muted); margin-top: 2px; }
+.pod .n { font-size: 46px; font-weight: 800; color: var(--bad); line-height: 1; margin: 14px 0 2px; }
+.pod.r1 .n { font-size: 60px; }
+.pod .nl { font-size: 12.5px; color: var(--cp-text-muted); }
+.pod .why { font-size: 12px; color: var(--cp-text); margin-top: 8px; line-height: 1.5; }
+.dch { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; }
+.dchip { font-size: 11px; font-weight: 700; border-radius: 6px; padding: 2px 7px; background: var(--bad-soft); color: var(--bad); }
+.rlist { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; box-shadow: var(--lift); overflow: hidden; margin-top: 14px; }
+.rrow { display: grid; grid-template-columns: 40px minmax(190px, 1.3fr) 120px 80px 160px 1.6fr; gap: 12px; align-items: center; padding: 10px 18px; border-top: 1px solid var(--cp-border); }
+.rrow.hd { border-top: 0; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--cp-text-soft); padding-top: 12px; padding-bottom: 8px; }
+.rrow .rk { font-weight: 800; color: var(--cp-text-soft); font-variant-numeric: tabular-nums; }
+.who { display: flex; gap: 10px; align-items: center; font-weight: 600; min-width: 0; }
+.who .av { width: 30px; height: 30px; font-size: 11px; }
+.rrow .ns { font-weight: 800; color: var(--bad); font-size: 16px; }
+.att { display: flex; align-items: center; gap: 8px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.att i { width: 80px; height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--bad) 70%, transparent); position: relative; overflow: hidden; }
+.att i s { position: absolute; left: 0; top: 0; bottom: 0; background: var(--ok); }
+.rrow .dch { justify-content: flex-start; margin: 0; }
+.tbars { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; box-shadow: var(--lift); padding: 6px 20px; }
+.tb { display: grid; grid-template-columns: 170px 1fr 210px; gap: 18px; align-items: center; padding: 12px 0; border-top: 1px solid var(--cp-border); }
+.tb:first-child { border-top: 0; }
+.tb .nm { display: flex; gap: 10px; align-items: center; font-weight: 700; }
+.track { height: 10px; border-radius: 5px; background: var(--cp-surface-soft); overflow: hidden; display: flex; }
+.track i { display: block; height: 100%; transition: width .5s ease; }
+.tb .v { text-align: right; font-size: 13px; color: var(--cp-text-muted); }
+.tb .v b { color: var(--cp-text); font-size: 16px; margin-right: 4px; }
+.hmcard { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; box-shadow: var(--lift); overflow-x: auto; padding: 14px 18px 18px; }
+.legend { display: flex; flex-wrap: wrap; gap: 18px; font-size: 12px; color: var(--cp-text-muted); margin-bottom: 12px; }
+.legend i { width: 12px; height: 12px; border-radius: 4px; display: inline-block; vertical-align: -2px; margin-right: 6px; }
+.hm { border-collapse: separate; border-spacing: 4px; }
+.hm th { font-size: 10.5px; color: var(--cp-text-soft); font-weight: 700; text-align: center; padding-bottom: 2px; line-height: 1.25; }
+.hm td.n { font-size: 12.5px; font-weight: 600; padding-right: 14px; white-space: nowrap; position: sticky; left: 0; background: var(--cp-surface); }
+.hm td.tg { font-size: 10.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; padding: 12px 0 2px; }
+.hm td.c { width: 24px; height: 24px; border-radius: 6px; }
+.h-here { background: var(--ok); }
+.h-out { background: var(--bad); }
+.h-missed { background: repeating-linear-gradient(135deg, var(--bad) 0 3px, color-mix(in srgb, var(--bad) 50%, transparent) 3px 6px); }
+.h-allowed { background: color-mix(in srgb, var(--amber) 60%, transparent); }
+.h-unchecked { box-shadow: inset 0 0 0 1.5px var(--cp-border); }
+.h-off { background: repeating-linear-gradient(135deg, var(--cp-surface-soft) 0 3px, var(--cp-border) 3px 4.5px); }
+.rule { font-size: 12.5px; color: var(--cp-text-muted); margin-top: 22px; max-width: 900px; }
+.printhead { display: none; }
+
+.toast { position: fixed; bottom: calc(20px + env(safe-area-inset-bottom)); max-width: calc(100% - 28px); left: 50%; transform: translate(-50%, 160%); visibility: hidden; background: var(--ink); color: #ffffff; border-radius: 999px; padding: 8px 8px 8px 18px; display: flex; gap: 14px; align-items: center; box-shadow: var(--cp-shadow); z-index: 50; transition: transform .2s ease, visibility .2s; font-size: 13.5px; border: 1px solid var(--ink-line); }
+.toast.show { transform: translate(-50%, 0); visibility: visible; }
+.toast button { background: var(--amber); color: #111111; border: 0; border-radius: 999px; padding: 5px 14px; font-weight: 800; font-size: 12.5px; }
+
+.m-show { display: none; }
+.rs-hd { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.rs-hd .h { margin: 0; }
+.logcard { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; box-shadow: var(--lift); overflow: hidden; }
+.lrow { display: grid; grid-template-columns: minmax(180px, 1.3fr) 150px 150px 130px 110px; gap: 12px; align-items: center; padding: 9px 18px; border-top: 1px solid var(--cp-border); font-size: 13px; }
+.lrow.hd { border-top: 0; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--cp-text-soft); padding-top: 12px; padding-bottom: 8px; }
+.lrow.more, .lrow.none { display: block; color: var(--cp-text-muted); }
+.lrow time { color: var(--cp-text-muted); font-variant-numeric: tabular-nums; }
+.lrow .a-in { color: var(--ok); font-weight: 700; } .lrow .a-off { color: var(--cp-text-muted); font-weight: 600; }
+
+@media (max-width: 860px) {
+  .rrow { grid-template-columns: 34px 1fr 60px; } .rrow > :nth-child(3), .rrow > :nth-child(5), .rrow > :nth-child(6) { display: none; }
+  .tb { grid-template-columns: 110px 1fr; } .tb .v { grid-column: 1 / -1; text-align: left; }
+  .hero { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .hs div { padding: 4px 16px; min-width: 120px; }
+  .lrow { grid-template-columns: 1fr auto; row-gap: 1px; }
+  .lrow > :nth-child(4), .lrow > :nth-child(5), .lrow.hd { display: none; }
+  .lrow time { grid-column: 1 / -1; font-size: 12px; }
+}
+@media (max-width: 700px) {
+  .in { padding-left: 14px; padding-right: 14px; }
+  .brand .in { gap: 10px; padding-top: 8px; padding-bottom: 8px; }
+  .brand img { height: 30px; }
+  .ttl { padding-left: 10px; } .ttl b { font-size: 14px; } .ttl span { display: none; }
+  .views button { padding: 6px 12px; font-size: 12.5px; }
+  .m-hide { display: none; } .m-show { display: inline; }
+  .saved { font-size: 0; gap: 0; }
+  .iconbtn { width: 32px; height: 32px; }
+  .dayhead .in.row { flex-direction: column; align-items: stretch; gap: 14px; padding-top: 14px; }
+  .dleft { display: grid; grid-template-columns: 36px minmax(0, 1fr) 36px; align-items: center; column-gap: 8px; row-gap: 8px; }
+  .dleft .eyebrow { grid-row: 1; grid-column: 1 / -1; justify-self: start; }
+  .dnav { display: contents; }
+  .dnav h1 { grid-row: 2; grid-column: 2; font-size: clamp(17px, 5.4vw, 24px); min-width: 0; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #prevDay { grid-row: 2; grid-column: 1; }
+  #nextDay { grid-row: 2; grid-column: 3; }
+  .arrow { width: 36px; height: 36px; }
+  .todaybtn { grid-row: 1; grid-column: 1 / -1; justify-self: end; padding: 4px 14px; font-size: 12.5px; }
+  .count { text-align: left; display: flex; align-items: center; gap: 14px; }
+  .count .big { justify-content: flex-start; flex: none; }
+  .count .big b { font-size: 32px; }
+  .hbar { flex: 1; width: auto; margin: 0; }
+  .hmeta { display: none; }
+  .timeline { gap: 14px; padding-top: 12px; padding-bottom: 14px; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 28px), transparent); }
+  .d { width: 46px; height: 54px; }
+  .d .n { font-size: 17px; }
+  .hdr.compact .dayhead .in.row { flex-direction: row; align-items: center; padding-top: 8px; padding-bottom: 10px; gap: 10px; }
+  .hdr.compact .dleft { flex: 1; min-width: 0; row-gap: 0; }
+  .hdr.compact .dnav h1 { font-size: 16px; min-width: 0; }
+  .hdr.compact .arrow { width: 32px; height: 32px; }
+  .hdr.compact .todaybtn, .hdr.compact .hbar { display: none; }
+  .hdr.compact .count { flex: none; }
+  .hdr.compact .count .big b { font-size: 22px; }
+  .hdr.compact .count .big span { font-size: 12px; }
+  main.wrap { padding-top: 14px; }
+  .notice { font-size: 13px; padding: 10px 12px; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+  .notice span { flex: 1 1 100%; }
+  .rrow { grid-template-columns: 30px 1fr auto; padding: 9px 14px; }
+  .rrow.hd > * { white-space: nowrap; }
+  .tb { row-gap: 6px; padding: 10px 0; }
+  .tbars { padding: 4px 16px; }
+  .podium { gap: 10px; }
+  .pod, .pod.r1 { display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "av rk n" "av nm n" "av tm n" "nl nl nl" "why why why" "dch dch dch"; column-gap: 14px; align-items: center; text-align: left; padding: 16px 16px 14px; }
+  .pod .rk { grid-area: rk; font-size: 10.5px; }
+  .pod .av, .pod.r1 .av { grid-area: av; width: 54px; height: 54px; font-size: 17px; margin: 0; }
+  .pod h3 { grid-area: nm; font-size: 16px; }
+  .pod .tm { grid-area: tm; margin-top: 0; }
+  .pod .n, .pod.r1 .n { grid-area: n; font-size: 40px; margin: 0; }
+  .pod .nl { grid-area: nl; margin-top: 10px; }
+  .pod .why { grid-area: why; margin-top: 4px; }
+  .pod .dch { grid-area: dch; justify-content: flex-start; margin-top: 6px; }
+  .team { border-radius: 14px; margin-bottom: 12px; }
+  .team-h { flex-wrap: wrap; gap: 10px; padding: 13px 14px 12px; }
+  .tn { flex-wrap: wrap; row-gap: 2px; }
+  .tn .sub { width: 100%; padding-left: 23px; }
+  .tstat { width: 100%; margin-left: 0; justify-content: flex-end; }
+  .tickall { margin-right: auto; }
+  .tiles { grid-template-columns: 1fr; padding: 12px 14px 14px; gap: 8px; }
+  .tile { min-height: 60px; }
+  .away { padding: 10px 14px 12px; }
+  .away-l { width: 100%; margin-bottom: 2px; }
+  .rep-head h1 { font-size: 24px; }
+  .tools, .tools .lseg { width: 100%; }
+  .tools .lseg button { flex: 1; }
+  .tool { flex: 1; justify-content: center; }
+  .hero { padding: 22px 20px; }
+  .hero .pct b { font-size: 64px; }
+  .hs div { flex: 1 1 45%; border-left: 0; padding: 8px 0; }
+  .rs-hd { flex-direction: column; align-items: flex-start; }
+  .lrow { padding: 9px 14px; }
+  .empty { padding: 40px 18px; }
+}
+@media (max-width: 440px) {
+  .ttl { display: none; }
+  .brand .in { gap: 12px; }
+}
+@media print {
+  @page { size: A4 landscape; margin: 12mm; }
+  body { background: #ffffff; }
+  .hdr, .no-print, #boardView, .toast { display: none !important; }
+  #reportView { display: block !important; }
+  main.wrap { padding-top: 0; }
+  .printhead { display: flex; align-items: center; gap: 14px; background: #000000; padding: 10px 16px; border-bottom: 3px solid #FA9D1E; margin-bottom: 16px; }
+  .printhead img { height: 32px; border-radius: 7px; }
+  .printhead span { color: #ffffff; font-weight: 700; font-size: 15px; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .pod, .rlist, .tbars, .hmcard, .hero { box-shadow: none; break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<header class="hdr" id="hdr">
+  <div class="brand">
+    <div class="in">
+      <img src="data:image/png;base64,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" alt="RMB">
+      <div class="ttl"><b>Office Check</b><span>COO Operations * 14 Dec 2026 to 11 Jan 2027</span></div>
+      <nav class="views">
+        <button class="on" data-view="board" id="vBoard"><span class="m-hide">Daily check</span><span class="m-show">Check</span></button>
+        <button data-view="report" id="vReport"><span class="m-hide">Culprit report</span><span class="m-show">Report</span></button>
+      </nav>
+      <span class="saved idle" id="saved">Nothing saved yet</span>
+      <button class="savebtn" id="saveBtn" type="button">Save</button>
+      <div class="menu">
+        <button class="iconbtn" id="menuBtn" title="Backup and reset" aria-haspopup="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg></button>
+        <div class="menu-pop" id="menuPop">
+          <button id="mExport">Download a backup<small>Saves every tick to a file</small></button>
+          <button id="mImport">Load a backup<small>Replaces the ticks in this browser</small></button>
+          <hr>
+          <button id="mClearDay">Clear this day<small>Removes the ticks for the date on screen</small></button>
+          <button id="mReset">Start again<small>Wipes every tick and the log</small></button>
+        </div>
+        <input type="file" id="importFile" accept=".json,application/json" hidden>
+      </div>
+    </div>
+  </div>
+  <div class="dayhead" id="dayHead">
+    <div class="in row">
+      <div class="dleft">
+        <div class="eyebrow" id="eyebrow"></div>
+        <div class="dnav">
+          <button class="arrow" id="prevDay" title="Previous working day (left arrow)"><</button>
+          <h1 id="dTitle"></h1>
+          <button class="arrow" id="nextDay" title="Next working day (right arrow)">></button>
+          <button class="todaybtn" id="todayBtn" title="Jump to today (T)">Today</button>
+        </div>
+      </div>
+      <div class="count" id="count">
+        <div class="big"><b id="cIn">0</b><span id="cDue">of 0 in</span></div>
+        <div class="hbar"><i id="cOk" style="background:var(--ok)"></i><i id="cBad" style="background:var(--bad)"></i></div>
+        <div class="hmeta" id="cMeta"></div>
+      </div>
+    </div>
+    <div class="in timeline" id="timeline"></div>
+  </div>
+</header>
+
+<main class="wrap in">
+  <div id="notice"></div>
+  <section id="boardView">
+    <div id="board"></div>
+  </section>
+  <section id="reportView" class="hide">
+    <div class="printhead"><img src="data:image/png;base64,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" alt="RMB"><span>Office Check * Culprit report</span></div>
+    <div class="rep-head">
+      <div><h1>Culprit report</h1><p id="repSub"></p></div>
+      <div class="tools no-print">
+        <div class="lseg" id="repRange"></div>
+        <button class="tool" id="copyRep"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="m-hide">Copy for email</span><span class="m-show">Copy</span></button>
+        <button class="tool" id="csvRep"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>CSV</button>
+        <button class="tool dark" id="printRep"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V4h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="6"/></svg><span class="m-hide">Print / PDF</span><span class="m-show">Print</span></button>
+      </div>
+    </div>
+    <div id="report"></div>
+  </section>
+</main>
+
+<div class="toast" id="toast"><span id="toastMsg"></span><button id="undoBtn">Undo</button></div>
+
+<script>
+const DATA = {"start": "2026-12-14", "end": "2027-01-11", "work": ["2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-04", "2027-01-05", "2027-01-06", "2027-01-07", "2027-01-08", "2027-01-11"], "holidays": {"2026-12-16": "Day of Reconciliation", "2026-12-25": "Christmas Day", "2027-01-01": "New Year's Day"}, "teams": [{"id": "pmc", "name": "PMC", "color": "#7A5C99", "fmt": "Short note: who is here until when, and when they're back", "people": [{"id": "pmc-beverley", "name": "Beverley", "role": "", "sub": "", "src": "Beverley here until Tues 15th Dec. Claudelle Londiwe until  18 Dec / Londiwe and Bev are back on 7 Jan", "backup": "", "d": "OOAAAAAAAAAAAAAOOO"}, {"id": "pmc-claudelle", "name": "Claudelle", "role": "", "sub": "", "src": "Beverley here until Tues 15th Dec. Claudelle Londiwe until  18 Dec / Londiwe and Bev are back on 7 Jan. No return date given for Claudelle.", "backup": "", "d": "OOOONNNNNNNNNNNNNN"}, {"id": "pmc-londiwe", "name": "Londiwe", "role": "", "sub": "", "src": "Beverley here until Tues 15th Dec. Claudelle Londiwe until  18 Dec / Londiwe and Bev are back on 7 Jan", "backup": "", "d": "OOOOAAAAAAAAAAAOOO"}]}, {"id": "blackops", "name": "Black Ops", "color": "#2B2F33", "fmt": "Office days in December, then the date they're back", "people": [{"id": "blackops-zanele", "name": "Zanele", "role": "", "sub": "", "src": "In: 14 and 15 Dec. Then from 4 Jan.", "backup": "", "d": "OOAAAAAAAAAAOOOOOO"}, {"id": "blackops-greg", "name": "Greg", "role": "", "sub": "", "src": "In: 14 Dec. Then from 4 Jan.", "backup": "", "d": "OAAAAAAAAAAAOOOOOO"}]}, {"id": "nwm", "name": "NWM", "color": "#006C68", "fmt": "Each person's office and leave days written out", "people": [{"id": "nwm-bradley", "name": "Bradley", "role": "", "sub": "", "src": "Office: 4, 7, 8, 9, 10, 14, 15 December and 4, 5, 6, 7, 8 January | On leave: 17 December to 2 January", "backup": "", "d": "OOLLLLLLLLLLOOOOON"}, {"id": "nwm-resego", "name": "Resego", "role": "", "sub": "", "src": "Office: 7, 8, 9, 10, 14, 15, 17, 21, 22, 23, 28, 29 December and 4, 5, 6, 7 January | On leave: 24, 30, 31 December", "backup": "", "d": "OOOAOOOLOOLLOOOOAN"}, {"id": "nwm-nelson", "name": "Nelson", "role": "", "sub": "", "src": "Office: 7, 8, 9, 10, 14, 15, 17, 21, 22, 23 December and 4, 5, 6, 7 January | On leave: 24, 28, 29, 30, 31 December", "backup": "", "d": "OOOAOOOLLLLLOOOOAN"}, {"id": "nwm-fritz", "name": "Fritz", "role": "", "sub": "", "src": "Office: 4, 7, 8, 9, 10, 11, 14, 15, 17, 18, 21, 22, 23, 24, 28, 29, 30, 31 December and 4, 5, 6, 7, 8 January | On leave: None", "backup": "", "d": "OOOOOOOOOOOOOOOOON"}]}, {"id": "ssi", "name": "SSI", "color": "#3B6E8F", "fmt": "A list of who's in the office, plus leave dates", "people": [{"id": "ssi-riana-ward", "name": "Riana Ward", "role": "", "sub": "", "src": "On the \"In office Dec'26\" list. Leave: 4 to 22 Jan.", "backup": "", "d": "OOOOOOOOOOOOLLLLLL"}, {"id": "ssi-justine-kutoane", "name": "Justine Kutoane", "role": "", "sub": "", "src": "On the \"In office Dec'26\" list. Leave: 17 to 21 Dec; 25 Jan to 5 Feb.", "backup": "", "d": "OOLLLOOOOOOOOOOOOO"}, {"id": "ssi-seipei-ramoroka", "name": "Seipei Ramoroka", "role": "", "sub": "", "src": "On the \"In office Dec'26\" list. Leave: 7 to 18 Dec.", "backup": "", "d": "LLLLOOOOOOOOOOOOOO"}, {"id": "ssi-alena-ndlovu", "name": "Alena Ndlovu", "role": "", "sub": "", "src": "On the \"In office Dec'26\" list.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "ssi-letanya-le-roux", "name": "Letanya Le Roux", "role": "", "sub": "", "src": "On the \"In office Dec'26\" list.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "ssi-kwenzo-simelane", "name": "Kwenzo Simelane", "role": "", "sub": "", "src": "Not on the \"In office Dec'26\" list. Leave: 24 Dec to 8 Jan.", "backup": "", "d": "AAAAAAALLLLLLLLLLA"}, {"id": "ssi-vashnie-lottering", "name": "Vashnie Lottering", "role": "", "sub": "", "src": "Not on the \"In office Dec'26\" list. Leave: 22 Dec to 8 Jan.", "backup": "", "d": "AAAAALLLLLLLLLLLLA"}, {"id": "ssi-kgabiso-mogomotsi-moeng", "name": "Kgabiso Mogomotsi (Moeng)", "role": "", "sub": "", "src": "Not on the \"In office Dec'26\" list. Leave: 24 Dec to 14 Jan.", "backup": "", "d": "AAAAAAALLLLLLLLLLL"}]}, {"id": "dataops", "name": "Data Ops", "color": "#009999", "fmt": "Calendar grid with leave days shaded", "people": [{"id": "dataops-natalie-williamson", "name": "Natalie Williamson", "role": "", "sub": "", "src": "Leave shaded on the calendar: 14 Dec to 5 Jan.", "backup": "Charlotte Mills / Tania Green", "d": "LLLLLLLLLLLLLLOOOO"}, {"id": "dataops-charlotte-mills", "name": "Charlotte Mills", "role": "", "sub": "", "src": "Leave shaded on the calendar: 28 Dec to 11 Jan.", "backup": "Tania Green", "d": "OOOOOOOOLLLLLLLLLL"}, {"id": "dataops-tania-green", "name": "Tania Green", "role": "", "sub": "", "src": "No leave shaded on the calendar.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "dataops-thuli-mhlengethwa", "name": "Thuli Mhlengethwa", "role": "", "sub": "", "src": "Leave shaded on the calendar: 14 Dec to 6 Jan.", "backup": "Mary/Emily", "d": "LLLLLLLLLLLLLLLOOO"}, {"id": "dataops-emily-mahlase", "name": "Emily Mahlase", "role": "", "sub": "", "src": "Leave shaded on the calendar: 14 Dec to 18 Dec.", "backup": "Lebo", "d": "LLLLOOOOOOOOOOOOOO"}, {"id": "dataops-mary-nkoana", "name": "Mary Nkoana", "role": "", "sub": "", "src": "Leave shaded on the calendar: 14 Dec to 18 Dec, 4 Jan to 8 Jan.", "backup": "Lebo", "d": "LLLLOOOOOOOOLLLLLO"}, {"id": "dataops-miyelani-tshabane", "name": "Miyelani Tshabane", "role": "", "sub": "", "src": "Leave shaded on the calendar: 14 Dec to 31 Dec.", "backup": "Mary/Emily/Lebo", "d": "LLLLLLLLLLLLOOOOOO"}, {"id": "dataops-mandlajr-nhlapo", "name": "Mandlajr Nhlapo", "role": "", "sub": "", "src": "Leave shaded on the calendar: 28 Dec to 4 Jan.", "backup": "", "d": "OOOOOOOOLLLLLOOOOO"}, {"id": "dataops-lebo-metseleng", "name": "Lebo Metseleng", "role": "", "sub": "", "src": "Leave shaded on the calendar: 21 Dec to 31 Dec.", "backup": "Mary", "d": "OOOOLLLLLLLLOOOOOO"}, {"id": "dataops-nadia-mcpherson", "name": "Nadia McPherson", "role": "", "sub": "", "src": "Leave shaded on the calendar: 4 Jan to 11 Jan.", "backup": "Miyelani/Lebo", "d": "OOOOOOOOOOOOLLLLLL"}]}, {"id": "recons", "name": "Recons", "color": "#FA9D1E", "fmt": "Day-by-day grid per team lead (name = in, otherwise the leave type)", "people": [{"id": "recons-rowan-naidoo", "name": "Rowan Naidoo", "role": "Manager", "sub": "", "src": "Rowan (manager is here 14 and 15, he is also here from 4 Jan onwards)", "backup": "", "d": "OOAAAAAAAAAAOOOOOO"}, {"id": "recons-sandra-johnson", "name": "Sandra Johnson", "role": "Team lead", "sub": "Sandra's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. In every working day on the grid.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "recons-haleema-jamal", "name": "Haleema Jamal", "role": "", "sub": "Sandra's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. In every working day on the grid.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "recons-sinaye-jokiwe", "name": "Sinaye Jokiwe", "role": "", "sub": "Sandra's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. In every working day on the grid.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "recons-cynthia-sinclair", "name": "Cynthia Sinclair", "role": "", "sub": "Sandra's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. In every working day on the grid.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "recons-julian-buitendag", "name": "Julian Buitendag", "role": "", "sub": "Sandra's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. In every working day on the grid.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "recons-nagan-pillay", "name": "Nagan Pillay", "role": "", "sub": "Sandra's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. Annual leave 17 Dec to 31 Dec.", "backup": "", "d": "OOLLLLLLLLLLOOOOOO"}, {"id": "recons-thabani-ndlovu", "name": "Thabani Ndlovu", "role": "Team lead", "sub": "Thabani's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. In every working day on the grid.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "recons-melanie-gow", "name": "Melanie Gow", "role": "", "sub": "Thabani's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. Annual leave 14 Dec to 28 Dec.", "backup": "", "d": "LLLLLLLLLOOOOOOOOO"}, {"id": "recons-blessing-muranda", "name": "Blessing Muranda", "role": "", "sub": "Thabani's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. In every working day on the grid.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "recons-dineo-sello", "name": "Dineo Sello", "role": "", "sub": "Thabani's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. In every working day on the grid.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "recons-mildred-muridili", "name": "Mildred Muridili", "role": "", "sub": "Thabani's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. Sick leave 14 Dec to 22 Dec.", "backup": "", "d": "SSSSSSOOOOOOOOOOOO"}, {"id": "recons-charlene-govender", "name": "Charlene Govender", "role": "", "sub": "Thabani's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. Annual leave 30 Dec to 31 Dec.", "backup": "", "d": "OOOOOOOOOOLLOOOOOO"}, {"id": "recons-patricia-zwane", "name": "Patricia Zwane", "role": "Team lead", "sub": "Patricia's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. In every working day on the grid.", "backup": "", "d": "OOOOOOOOOOOOOOOOOO"}, {"id": "recons-thonifho-raphasha", "name": "Thonifho Raphasha", "role": "", "sub": "Patricia's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. Annual leave 14 Dec to 24 Dec.", "backup": "", "d": "LLLLLLLLOOOOOOOOOO"}, {"id": "recons-mishumo-maboko", "name": "Mishumo Maboko", "role": "", "sub": "Patricia's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. Annual leave 23 Dec to 31 Dec.", "backup": "", "d": "OOOOOOLLLLLLOOOOOO"}, {"id": "recons-refiloe-mmoledi", "name": "Refiloe Mmoledi", "role": "", "sub": "Patricia's team", "src": "Grid runs to 4 Jan; everyone in Recons is in from 5 Jan. Annual leave 23 Dec to 31 Dec.", "backup": "", "d": "OOOOOOLLLLLLOOOOOO"}]}, {"id": "dumi", "name": "Dumi's team", "color": "#B5653A", "fmt": "Start and end dates, with office days coloured green", "people": [{"id": "dumi-tumi", "name": "Tumi", "role": "", "sub": "", "src": "In office (green on the sheet): 14 Dec to 18 Dec. Sheet covers 14 Dec to 8 Jan.", "backup": "", "d": "OOOOAAAAAAAAAAAAAN"}, {"id": "dumi-nokwazi", "name": "Nokwazi", "role": "", "sub": "", "src": "In office (green on the sheet): 14 Dec to 18 Dec. Sheet covers 14 Dec to 8 Jan.", "backup": "", "d": "OOOOAAAAAAAAAAAAAN"}, {"id": "dumi-mantsho", "name": "Mantsho", "role": "", "sub": "", "src": "In office (green on the sheet): 14 Dec to 18 Dec, 4 Jan to 8 Jan. Sheet covers 14 Dec to 8 Jan.", "backup": "", "d": "OOOOAAAAAAAAOOOOON"}, {"id": "dumi-portia", "name": "Portia", "role": "", "sub": "", "src": "In office (green on the sheet): 14 Dec to 18 Dec, 5 Jan to 8 Jan. Sheet covers 14 Dec to 8 Jan.", "backup": "", "d": "OOOOAAAAAAAAAOOOON"}, {"id": "dumi-lena", "name": "Lena", "role": "", "sub": "", "src": "In office (green on the sheet): 14 Dec to 18 Dec. Sheet covers 14 Dec to 8 Jan.", "backup": "", "d": "OOOOAAAAAAAAAAAAAN"}, {"id": "dumi-abieda", "name": "Abieda", "role": "", "sub": "", "src": "In office (green on the sheet): 14 Dec to 24 Dec, 4 Jan to 8 Jan. Sheet covers 14 Dec to 8 Jan.", "backup": "", "d": "OOOOOOOOAAAAOOOOON"}, {"id": "dumi-lillian", "name": "Lillian", "role": "", "sub": "", "src": "In office (green on the sheet): 14 Dec to 18 Dec, 28 Dec to 8 Jan. Sheet covers 14 Dec to 8 Jan. Start date typed as 28 Jan 2026 on the sheet; the green cells show 28 Dec.", "backup": "", "d": "OOOOAAAAOOOOOOOOON"}, {"id": "dumi-audrey", "name": "Audrey", "role": "", "sub": "", "src": "In office (green on the sheet): 21 Dec to 24 Dec. Sheet covers 14 Dec to 8 Jan.", "backup": "", "d": "AAAAOOOOAAAAAAAAAN"}, {"id": "dumi-sifiso", "name": "Sifiso", "role": "", "sub": "", "src": "In office (green on the sheet): 14 Dec to 18 Dec, 4 Jan to 8 Jan. Sheet covers 14 Dec to 8 Jan.", "backup": "", "d": "OOOOAAAAAAAAOOOOON"}, {"id": "dumi-isabel", "name": "Isabel", "role": "", "sub": "", "src": "In office (green on the sheet): 14 Dec to 18 Dec. Sheet covers 14 Dec to 8 Jan.", "backup": "", "d": "OOOOAAAAAAAAAAAAAN"}, {"id": "dumi-miempie", "name": "Miempie", "role": "", "sub": "", "src": "In office (green on the sheet): 14 Dec to 22 Dec, 4 Jan to 8 Jan. Sheet covers 14 Dec to 8 Jan.", "backup": "", "d": "OOOOOOAAAAAAOOOOON"}, {"id": "dumi-natasha", "name": "Natasha", "role": "", "sub": "", "src": "In office (green on the sheet): 4 Jan to 8 Jan. Sheet covers 14 Dec to 8 Jan.", "backup": "", "d": "AAAAAAAAAAAAOOOOON"}]}]};
+const $ = s => document.querySelector(s);
+const WORK = DATA.work;
+const WIDX = {}; WORK.forEach((d, i) => { WIDX[d] = i; });
+const HOL = DATA.holidays;
+const ORDER = ["recons", "dataops", "ssi", "dumi", "nwm", "pmc", "blackops"];
+const DARK = document.documentElement.getAttribute("data-theme") === "dark";
+const TEAMS = DATA.teams.slice().sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
+// Black Ops is near-black, which disappears on the dark theme
+if (DARK) TEAMS.forEach(t => { if (t.id === "blackops") t.color = "#A6A6A7"; });
+const PEOPLE = [], PB = {};
+TEAMS.forEach(t => t.people.forEach(p => { p.team = t; PEOPLE.push(p); PB[p.id] = p; }));
+const CODE = { O: "Office", L: "Leave", S: "Sick", A: "Not scheduled", N: "No info" };
+const CODE_LONG = { O: "Due in the office", L: "On leave", S: "Off sick", A: "Not due in, per the schedule", N: "The leave sheet doesn't cover this day" };
+const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const MONL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+const DOWL = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const pad = n => String(n).padStart(2, "0");
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const parse = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+const addDays = (s, n) => { const d = parse(s); d.setDate(d.getDate() + n); return iso(d); };
+const short = s => { const d = parse(s); return `${d.getDate()} ${MON[d.getMonth()]}`; };
+const dayShort = s => `${DOW[parse(s).getDay()]} ${short(s)}`;
+const dayLong = s => { const d = parse(s); return `${DOWL[d.getDay()]} ${d.getDate()} ${MONL[d.getMonth()]}`; };
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const initials = n => n.replace(/\(.*?\)/g, "").trim().split(/\s+/).map(w => w[0]).slice(0, 2).join("").toUpperCase();
+const first = p => p.name.split(" ")[0];
+const nowHM = () => { const d = new Date(); return `${pad(d.getHours())}:${pad(d.getMinutes())}`; };
+const pctTxt = r => r == null ? "n/a" : Math.round(r * 100) + "%";
+const REAL_TODAY = iso(new Date());
+// Before the first day it runs as a practice copy: any day can be ticked and none of it carries into the real check
+const PRACTICE = REAL_TODAY < DATA.start;
+const TODAY = PRACTICE ? addDays(DATA.end, 1) : REAL_TODAY;
+const SVG_CHECK = '<svg class="c" viewBox="0 0 24 24" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const SVG_X = '<svg class="x" viewBox="0 0 24 24" fill="none" stroke-width="3.2" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg>';
+const SVG_CLOSE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+
+/* ---------- saved state ---------- */
+const KEY = PRACTICE ? "rmb-office-check:practice" : "rmb-office-check:v2";
+if (!PRACTICE) try { localStorage.removeItem("rmb-office-check:practice"); } catch (e) { /* storage blocked */ }
+let S = { marks: {}, sched: {}, log: [], updated: null };
+try {
+  const raw = JSON.parse(localStorage.getItem(KEY) || "null");
+  if (raw && raw.marks) S = { marks: raw.marks, sched: raw.sched || {}, log: Array.isArray(raw.log) ? raw.log : [], updated: raw.updated || null };
+} catch (e) { /* first run or storage blocked */ }
+let storageOk = true;
+function persist() {
+  S.updated = new Date().toISOString();
+  try { localStorage.setItem(KEY, JSON.stringify(S)); storageOk = true; } catch (e) { storageOk = false; }
+  showSaved();
+}
+function showSaved() {
+  const el = $("#saved");
+  el.className = "saved";
+  if (!storageOk) { el.textContent = "Not saving here. Download a backup."; el.classList.add("warn"); return; }
+  if (!S.updated) { el.textContent = "Nothing saved yet"; el.classList.add("idle"); return; }
+  const d = new Date(S.updated);
+  el.textContent = `Saved ${iso(d) === REAL_TODAY ? "" : short(iso(d)) + ", "}${pad(d.getHours())}:${pad(d.getMinutes())}`;
+}
+
+/* ---------- schedule and ticks ---------- */
+function base(p, date) { const i = WIDX[date]; return i == null ? "N" : p.d[i]; }
+function sched(p, date) { const o = S.sched[date] && S.sched[date][p.id]; return o || base(p, date); }
+function mk(p, date) { return (S.marks[date] && S.marks[date][p.id]) || null; }
+const CUTOFF = "10:00";
+function dayTouched(date) { const m = S.marks[date]; return !!m && Object.keys(m).some(id => PB[id]); }
+function outcome(p, date) {
+  const m = mk(p, date);
+  if (m) return m.s;
+  if (date > TODAY) return "future";
+  if (date < TODAY) return dayTouched(date) ? "missed" : "unchecked";
+  return dayTouched(date) && nowHM() >= CUTOFF ? "missed" : "waiting";
+}
+const OUT_LABEL = { here: "In", out: "Not in", missed: "Not ticked", allowed: "Not ticked (1 a week allowed)", waiting: "Not in yet", unchecked: "Not checked", future: "Due in" };
+
+/* ---------- weekly rule ---------- */
+// One missed day is allowed in a full week. In a week with a public holiday, or any day off on their
+// schedule (leave, sick, not scheduled), they must be in every day they're due.
+const monOf = d => addDays(d, 1 - (parse(d).getDay() || 7));
+const WEEKS = {};
+WORK.forEach(d => { const m = monOf(d); (WEEKS[m] = WEEKS[m] || { mon: m, days: [], hol: false }).days.push(d); });
+Object.keys(HOL).forEach(h => { const w = WEEKS[monOf(h)]; if (w) w.hol = true; });
+const isMiss = o => o === "missed" || o === "out";
+function weekRule(p, mon) {
+  const w = WEEKS[mon];
+  const leave = w.days.some(d => /^[LSAW]$/.test(sched(p, d)));
+  const allow = w.hol || leave ? 0 : 1;
+  const misses = w.days.filter(d => sched(p, d) === "O" && isMiss(outcome(p, d)));
+  return { mon, allow, why: w.hol ? "holiday" : leave ? "leave" : "", misses, over: misses.length > allow };
+}
+function status(p, date) {
+  const o = outcome(p, date);
+  return isMiss(o) && !weekRule(p, monOf(date)).over ? "allowed" : o;
+}
+const whyTxt = w => `Week of ${short(w.mon)}: missed ${w.misses.length}, ${w.allow ? "1 allowed" : w.why === "holiday" ? "none allowed (public holiday)" : "none allowed (day off that week)"}`;
+function dayKind(date) {
+  if (date < DATA.start || date > DATA.end) return "outside";
+  const w = parse(date).getDay();
+  if (w === 0 || w === 6) return "weekend";
+  if (HOL[date]) return "holiday";
+  return "work";
+}
+function dayTotals(date, teams) {
+  const r = { due: 0, here: 0, out: 0, missed: 0, allowed: 0, waiting: 0, unchecked: 0, future: 0 };
+  (teams || TEAMS).forEach(t => t.people.forEach(p => { if (sched(p, date) === "O") { r.due++; r[status(p, date)]++; } }));
+  return r;
+}
+
+/* ---------- undo ---------- */
+let undoSnap = null, toastTimer = null;
+function snap(date) { undoSnap = date ? { date, m: JSON.stringify(S.marks[date] || null), s: JSON.stringify(S.sched[date] || null), n: S.log.length } : { all: JSON.stringify({ marks: S.marks, sched: S.sched, log: S.log }) }; }
+function logIt(p, date, a) {
+  S.log.push({ at: new Date().toISOString(), d: date, id: p.id, a });
+  if (S.log.length > 5000) S.log.splice(0, S.log.length - 5000);
+}
+function undo() {
+  if (!undoSnap) return;
+  if (undoSnap.all) { const a = JSON.parse(undoSnap.all); S.marks = a.marks; S.sched = a.sched; S.log = a.log || []; }
+  else {
+    const m = JSON.parse(undoSnap.m), s = JSON.parse(undoSnap.s);
+    if (m) S.marks[undoSnap.date] = m; else delete S.marks[undoSnap.date];
+    if (s) S.sched[undoSnap.date] = s; else delete S.sched[undoSnap.date];
+    S.log.length = Math.min(S.log.length, undoSnap.n);
+  }
+  undoSnap = null; persist(); renderAll(); hideToast();
+}
+function toast(msg, canUndo = true) {
+  $("#toastMsg").textContent = msg;
+  $("#undoBtn").style.display = canUndo && undoSnap ? "" : "none";
+  $("#toast").classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(hideToast, 4500);
+}
+function hideToast() { $("#toast").classList.remove("show"); }
+function setMark(p, date, s) {
+  snap(date);
+  const day = S.marks[date] || (S.marks[date] = {});
+  if (!s) delete day[p.id];
+  else day[p.id] = { s, t: s === "here" ? (date === TODAY || PRACTICE ? nowHM() : "") : "" };
+  if (!Object.keys(day).length) delete S.marks[date];
+  logIt(p, date, s === "here" ? "in" : s === "out" ? "out" : "off");
+  persist();
+}
+
+/* ---------- view state ---------- */
+const FIRST = WORK[0], LAST = WORK[WORK.length - 1];
+const TODAY_IN = TODAY >= DATA.start && TODAY <= DATA.end;
+const HOME = TODAY_IN ? TODAY : PRACTICE || TODAY < DATA.start ? FIRST : LAST;
+let cur = HOME;
+let view = "board", celebrate = false, range = "all", REP = null;
+const done = new Set();
+function go(date) { cur = date; renderAll(); }
+function step(dir) {
+  const next = dir > 0 ? WORK.find(d => d > cur) : WORK.slice().reverse().find(d => d < cur);
+  if (next) go(next);
+}
+function rel(date) {
+  if (date === TODAY) return "Today";
+  const n = Math.round((parse(date) - parse(TODAY)) / 864e5);
+  if (n === -1) return "Yesterday";
+  if (n === 1) return "Tomorrow";
+  return n < 0 ? `${-n} days ago` : `In ${n} days`;
+}
+
+/* ---------- header ---------- */
+function renderHeader() {
+  const kind = dayKind(cur);
+  $("#eyebrow").textContent = (PRACTICE ? "Practice" : rel(cur)) + (kind === "holiday" ? " * Public holiday" : kind === "weekend" ? " * Weekend" : "");
+  $("#dTitle").textContent = dayLong(cur);
+  $("#prevDay").disabled = !WORK.some(d => d < cur);
+  $("#nextDay").disabled = !WORK.some(d => d > cur);
+  const tb = $("#todayBtn");
+  tb.classList.toggle("on", cur === TODAY);
+  tb.title = TODAY_IN ? "Jump to today (T)" : `Today is outside the schedule, so this goes to ${dayShort(HOME)}`;
+  const c = $("#count");
+  if (kind !== "work") { c.classList.add("hide"); return; }
+  c.classList.remove("hide");
+  const T = dayTotals(cur), f = n => T.due ? (100 * n / T.due) + "%" : "0%";
+  $("#cIn").textContent = T.here;
+  $("#cDue").textContent = `of ${T.due} in`;
+  $("#cOk").style.width = f(T.here);
+  $("#cBad").style.width = f(T.out + T.missed);
+  $("#cMeta").innerHTML = cur > TODAY ? `<b>${T.due}</b> due in * ticking opens on the day`
+    : cur === TODAY ? `<b>${T.due - T.here}</b> still to tick${dayTouched(cur) ? ` * no-shows count from ${CUTOFF}` : ""}`
+    : dayTouched(cur) ? `<b>${T.out + T.missed + T.allowed}</b> not in${T.allowed ? ` * ${T.allowed} allowed this week` : ""}` : "No ticks, so this day doesn't count";
+}
+function renderTimeline() {
+  const weeks = [];
+  for (let d = DATA.start; d <= DATA.end; d = addDays(d, 1)) {
+    const w = parse(d).getDay();
+    if (w === 0 || w === 6) continue;
+    const mon = addDays(d, 1 - w);
+    if (!weeks.length || weeks[weeks.length - 1].mon !== mon) weeks.push({ mon, days: [] });
+    weeks[weeks.length - 1].days.push(d);
+  }
+  $("#timeline").innerHTML = weeks.map(wk => `<div class="wk"><div class="wk-l">${wk.days.length > 2 ? "Week of " : ""}${short(wk.mon)}</div><div class="wk-d">${wk.days.map(d => {
+    const n = parse(d).getDate(), cls = ["d"];
+    if (d === TODAY) cls.push("today");
+    if (d === cur) cls.push("sel");
+    if (HOL[d]) return `<div class="${cls.join(" ")} hol" title="${esc(HOL[d])}"><span class="w">Hol</span><span class="n">${n}</span></div>`;
+    const T = dayTotals(d);
+    let bar = "";
+    if (T.due && d <= TODAY) { const f = x => (100 * x / T.due).toFixed(1) + "%"; bar = `<i style="width:${f(T.here)};background:var(--ok)"></i><i style="width:${f(T.out + T.missed)};background:var(--bad)"></i>`; }
+    return `<button class="${cls.join(" ")}" data-date="${d}" title="${dayLong(d)}: ${T.due} due in"><span class="w">${d === TODAY ? "Today" : DOW[parse(d).getDay()]}</span><span class="n">${n}</span><span class="p">${bar}</span></button>`;
+  }).join("")}</div></div>`).join("");
+  const sel = $("#timeline .d.sel");
+  if (sel) { const s = $("#timeline"), a = sel.getBoundingClientRect(), b = s.getBoundingClientRect(); s.scrollLeft += (a.left - b.left) - s.clientWidth / 2 + a.width / 2; }
+}
+
+/* ---------- board ---------- */
+const ICONS = {
+  weekend: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>',
+  holiday: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/></svg>',
+  outside: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>'
+};
+function tile(p, date) {
+  const o = status(p, date), m = mk(p, date), fut = date > TODAY;
+  const meta = [o === "here" && m.t ? `In at ${m.t}` : OUT_LABEL[o], p.role].filter(Boolean).join(" * ");
+  return `<button class="tile st-${o}" data-act="tick" data-id="${p.id}" aria-pressed="${o === "here"}" ${fut ? 'disabled title="Ticking opens on the day"' : ""}>
+    <span class="t-av">${initials(p.name)}</span>
+    <span class="t-txt"><span class="t-name">${esc(p.name)}</span><span class="t-meta">${esc(meta)}</span></span>
+    <span class="t-ck">${SVG_CHECK}${SVG_X}</span>
+  </button>`;
+}
+function renderBoard() {
+  const kind = dayKind(cur);
+  const anyTicks = Object.keys(S.marks).length > 0 || S.log.length > 0;
+  $("#notice").innerHTML = PRACTICE ? `<div class="notice no-print"><span><b>Practice run.</b> The real check starts on Monday 14 December. Until then you can tick any day to try it out. None of it carries over.</span>${anyTicks ? `<button class="btn" data-act="clearpractice">Clear practice</button>` : ""}</div>`
+    : TODAY > DATA.end ? `<div class="notice no-print"><span><b>The schedule ended on 11 January.</b> Everything you ticked is still in the culprit report.</span></div>` : "";
+  if (kind !== "work") {
+    const prev = WORK.slice().reverse().find(d => d < cur), next = WORK.find(d => d > cur);
+    const head = kind === "weekend" ? "Weekend" : kind === "holiday" ? HOL[cur] : "Outside the schedule";
+    const sub = kind === "outside" ? "Office Check covers 14 December to 11 January." : kind === "holiday" ? "Public holiday. Nobody is due in." : "Nobody is due in.";
+    $("#board").innerHTML = `<div class="empty"><div class="ico">${ICONS[kind]}</div><h2>${esc(head)}</h2><p>${sub}</p>
+      ${prev ? `<button class="btn" data-go="${prev}">< ${dayShort(prev)}</button> ` : ""}${next ? `<button class="btn dark" data-go="${next}">${dayShort(next)} ></button>` : ""}</div>`;
+    return;
+  }
+  const rows = TEAMS.map(t => ({ t, due: t.people.filter(p => sched(p, cur) === "O"), off: t.people.filter(p => sched(p, cur) !== "O") }));
+  rows.sort((a, b) => (b.due.length > 0) - (a.due.length > 0));
+  const C = 2 * Math.PI * 14;
+  const hint = cur < TODAY && !dayTouched(cur) ? `<p class="hint">No ticks on this day, so it doesn't count in the report.</p>` : "";
+  $("#board").innerHTML = hint + rows.map(({ t, due, off }) => {
+    const T = dayTotals(cur, [t]);
+    const complete = T.due > 0 && T.here === T.due;
+    const key = cur + "|" + t.id, burst = complete && celebrate && !done.has(key);
+    if (complete) done.add(key); else done.delete(key);
+    const keys = [...new Set(due.map(p => p.sub || p.role || ""))];
+    const grouped = keys.filter(Boolean).length > 1;
+    let tiles = "";
+    if (grouped) keys.forEach(k => { tiles += `<div class="grp">${esc(k || "Team")}</div>` + due.filter(p => (p.sub || p.role || "") === k).map(p => tile(p, cur)).join(""); });
+    else tiles = due.map(p => tile(p, cur)).join("");
+    const canTickAll = T.due && cur <= TODAY && T.here < T.due;
+    const sub = T.due ? `${T.due} due in${off.length ? ` * ${off.length} not due` : ""}` : "Nobody due in today";
+    return `<section class="team ${complete ? "complete" : ""} ${T.due ? "" : "nobody"}" style="--tc:${t.color}" data-team="${t.id}">
+      ${burst ? '<div class="burst"></div>' : ""}
+      <div class="team-h">
+        <div class="tn"><span class="sw"></span><h2 title="Leave sheet format: ${esc(t.fmt)}">${esc(t.name)}</h2><span class="sub">${sub}</span>
+          <span class="allin-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>All in</span></div>
+        ${T.due ? `<div class="tstat">
+          ${canTickAll ? `<button class="tickall" data-act="allin"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tick everyone</button>` : ""}
+          <div class="num"><b>${T.here}</b><span>of ${T.due} in</span></div>
+          <svg class="mring" viewBox="0 0 36 36"><circle class="bg" cx="18" cy="18" r="14"/><circle class="fg" cx="18" cy="18" r="14" style="stroke-dasharray:${C};stroke-dashoffset:${C * (1 - T.here / T.due)}"/></svg>
+        </div>` : ""}
+        ${T.due ? `<span class="bar" style="width:${100 * T.here / T.due}%"></span>` : ""}
+      </div>
+      ${T.due ? `<div class="tiles">${tiles}</div>` : ""}
+      ${off.length ? `<div class="away"><span class="away-l">Not due in</span>${off.map(p => { const c = sched(p, cur); return `<span class="ac k-${c}" title="${esc(CODE_LONG[c])}"><span class="dot"></span>${esc(p.name)} <em>${CODE[c]}</em></span>`; }).join("")}</div>` : ""}
+    </section>`;
+  }).join("");
+  document.querySelectorAll(".burst").forEach(b => {
+    const cols = ["var(--amber)", "var(--teal)", "var(--ok)", "var(--amber-2)"];
+    b.innerHTML = Array.from({ length: 20 }, (_, i) => {
+      const a = (i / 20) * Math.PI * 2, r = 50 + Math.random() * 60;
+      return `<i style="background:${cols[i % 4]};--x:${Math.cos(a) * r}px;--y:${Math.sin(a) * r * 0.55}px"></i>`;
+    }).join("");
+    setTimeout(() => b.remove(), 1000);
+  });
+  celebrate = false;
+}
+/* ---------- tallies ---------- */
+function personTally(p, from, to) {
+  const r = { p, due: 0, here: 0, out: 0, missed: 0, allowed: 0, unchecked: 0, waiting: 0, future: 0, misses: [] };
+  WORK.forEach(d => {
+    if (d < from || d > to || d > TODAY || sched(p, d) !== "O") return;
+    r.due++;
+    const o = status(p, d); r[o]++;
+    if (isMiss(o)) r.misses.push({ d, o });
+  });
+  // misses only land here in weeks where they went over the limit
+  r.weeks = [...new Set(r.misses.map(x => monOf(x.d)))].map(m => weekRule(p, m));
+  r.noshow = r.out + r.missed; r.absent = r.noshow + r.allowed; r.counted = r.here + r.absent;
+  r.rate = r.counted ? r.here / r.counted : null;
+  return r;
+}
+
+/* ---------- report ---------- */
+function rangeDates() {
+  const last = TODAY < DATA.end ? TODAY : DATA.end;
+  const mon = s => addDays(s, 1 - (parse(s).getDay() || 7));
+  if (range === "thisweek") { const m = mon(last); return [m, addDays(m, 4)]; }
+  if (range === "lastweek") { const m = addDays(mon(last), -7); return [m, addDays(m, 4)]; }
+  return [DATA.start, last];
+}
+const RULE = `<p class="rule"><b>How it's counted.</b> A day only counts if you ticked at least one person that day, so days you weren't in are skipped. On a day that counts, anyone due in who wasn't ticked missed it (on the day itself, only from ${CUTOFF}). Everyone may miss one day in a full week. In a week with a public holiday, or if they're off on any day that week (leave, sick or not scheduled), they must be in every day they're due. Anyone who misses more than that is a culprit.</p>`;
+function renderReport() {
+  $("#repRange").innerHTML = [["all", "Whole period"], ["thisweek", "This week"], ["lastweek", "Last week"]].map(([k, l]) => `<button class="${range === k ? "on" : ""}" data-range="${k}">${l}</button>`).join("");
+  const [from, to] = rangeDates();
+  const days = WORK.filter(d => d >= from && d <= to && d <= TODAY);
+  const per = PEOPLE.map(p => personTally(p, from, to));
+  const sum = k => per.reduce((a, r) => a + r[k], 0);
+  const tot = { here: sum("here"), noshow: sum("noshow"), absent: sum("absent"), counted: sum("counted") };
+  tot.rate = tot.counted ? tot.here / tot.counted : null;
+  const end = days.length ? days[days.length - 1] : to;
+  const rangeTxt = `${short(from < DATA.start ? DATA.start : from)} to ${short(end)}`;
+  const checked = days.filter(d => S.marks[d] && Object.keys(S.marks[d]).length).length;
+  $("#repRange").classList.toggle("hide", PRACTICE);
+  $("#repSub").textContent = (PRACTICE ? "Practice run * " : "") + (days.length ? `${rangeTxt} * ${checked} day${checked === 1 ? "" : "s"} ticked` : "14 December to 11 January");
+  const culprits = per.filter(r => r.noshow > 0).sort((a, b) => b.noshow - a.noshow || a.rate - b.rate || a.p.name.localeCompare(b.p.name));
+  const teams = TEAMS.map(t => {
+    const rs = per.filter(r => r.p.team === t), s = k => rs.reduce((a, r) => a + r[k], 0);
+    const o = { t, here: s("here"), noshow: s("noshow"), allowed: s("allowed"), absent: s("absent"), counted: s("counted") };
+    o.rate = o.counted ? o.here / o.counted : null; return o;
+  }).sort((a, b) => (b.rate == null ? -1 : b.rate) - (a.rate == null ? -1 : a.rate));
+  REP = { from, to, rangeTxt, per, tot, culprits, teams };
+  if (!tot.counted) {
+    const msg = days.length ? "Nobody has been ticked on these days yet. The report fills in as you tick people off." : "These days haven't happened yet.";
+    $("#report").innerHTML = `<div class="empty"><div class="ico">${ICONS.outside}</div><h2>Nothing to report yet</h2><p>${msg}</p><button class="btn dark" data-view="board">Go to the daily check</button></div>${RULE}`;
+    return;
+  }
+  const byDay = days.map(d => { const T = dayTotals(d); return { d, n: T.out + T.missed + T.allowed }; }).sort((a, b) => b.n - a.n);
+  const worst = byDay[0] && byDay[0].n ? { b: dayShort(byDay[0].d), s: `${byDay[0].n} not in` } : { b: "None", s: "everyone in" };
+  const okOnly = per.filter(r => r.allowed && !r.noshow).length;
+  const lowest = teams.filter(o => o.counted).slice(-1)[0];
+  let h = `<div class="hero"><div class="pct"><small>Attendance</small><b>${pctTxt(tot.rate)}</b></div>
+    <div class="hs"><div class="ok"><b>${tot.here}</b><span>Showed up</span></div><div class="bad"><b>${culprits.length}</b><span>Culprit${culprits.length === 1 ? "" : "s"}</span></div>
+    <div class="txt"><b>${worst.b}</b><span>Worst day, ${worst.s}</span></div><div class="txt"><b>${esc(lowest.t.name)}</b><span>Lowest team, ${pctTxt(lowest.rate)}</span></div></div></div>`;
+
+  const okTxt = okOnly ? ` ${okOnly} more missed one day in a full week, which is allowed.` : "";
+  h += `<div class="rs"><h2>Culprits</h2><p class="h">${culprits.length ? `${culprits.length} ${culprits.length > 1 ? "people" : "person"} missed more days than allowed.` : "Nobody missed more days than allowed."}${okTxt}</p>`;
+  if (culprits.length) {
+    const chips = r => r.misses.map(x => `<span class="dchip" title="${x.o === "out" ? "Marked not in" : "Not ticked"}">${short(x.d)}</span>`).join("");
+    const pod = (r, i) => `<div class="pod r${i + 1}" style="--tc:${r.p.team.color}">
+      <div class="rk">No. ${i + 1}</div><div class="av">${initials(r.p.name)}</div>
+      <h3>${esc(r.p.name)}</h3><div class="tm"><span class="sw" style="width:9px;height:9px"></span>${esc(r.p.team.name)}</div>
+      <div class="n">${r.noshow}</div><div class="nl">day${r.noshow > 1 ? "s" : ""} missed * ${pctTxt(r.rate)} attendance</div>
+      <div class="why">${r.weeks.map(whyTxt).join("<br>")}</div>
+      <div class="dch">${chips(r)}</div></div>`;
+    const top = culprits.slice(0, 3), order = top.length === 3 ? [1, 0, 2] : top.length === 2 ? [1, 0] : [0];
+    h += `<div class="podium" style="grid-template-columns:${top.length === 3 ? "1fr 1.15fr 1fr" : top.length === 2 ? "1fr 1.15fr" : "minmax(0, 420px)"}">${order.map(i => pod(top[i], i)).join("")}</div>`;
+    if (culprits.length > 3) {
+      h += `<div class="rlist"><div class="rrow hd"><span>#</span><span>Name</span><span>Team</span><span>Missed</span><span>Attendance</span><span>Days missed</span></div>
+        ${culprits.slice(3).map((r, i) => `<div class="rrow" style="--tc:${r.p.team.color}"><span class="rk">${i + 4}</span>
+          <span class="who"><span class="av">${initials(r.p.name)}</span>${esc(r.p.name)}</span><span>${esc(r.p.team.name)}</span><span class="ns">${r.noshow}</span>
+          <span class="att"><i><s style="width:${100 * r.rate}%"></s></i>${pctTxt(r.rate)}</span><span class="dch" title="${esc(r.weeks.map(whyTxt).join(". "))}">${chips(r)}</span></div>`).join("")}</div>`;
+    }
+  }
+  h += `</div>`;
+
+  h += `<div class="rs"><h2>By team</h2><p class="h">Share of counted office days each team showed up for. Amber is a missed day that was allowed.</p><div class="tbars">${teams.map(o => {
+    const all = o.here + o.absent, w = n => all ? (100 * n / all) + "%" : "0%";
+    return `<div class="tb" style="--tc:${o.t.color}"><div class="nm"><span class="sw"></span>${esc(o.t.name)}</div>
+      <div class="track">${all ? `<i style="width:${w(o.here)};background:var(--ok)"></i><i style="width:${w(o.allowed)};background:var(--amber)"></i><i style="width:${w(o.noshow)};background:var(--bad)"></i>` : ""}</div>
+      <div class="v">${o.counted ? `<b>${pctTxt(o.rate)}</b>${o.here} of ${o.counted}${o.absent ? `, ${o.absent} missed` : ""}` : "Not ticked yet"}</div></div>`;
+  }).join("")}</div></div>`;
+
+  const shown = per.filter(r => r.due > 0);
+  h += `<div class="rs"><h2>Day by day</h2><p class="h">Every person due in during this period.</p><div class="hmcard">
+    <div class="legend"><span><i class="h-here"></i>In</span><span><i class="h-missed"></i>Not ticked</span><span><i class="h-allowed"></i>Not ticked, allowed</span><span><i class="h-unchecked"></i>Not checked</span><span><i class="h-off"></i>Not due in</span></div>
+    <table class="hm"><tr><th></th>${days.map(d => `<th>${DOW[parse(d).getDay()].slice(0, 2)}<br>${parse(d).getDate()}</th>`).join("")}</tr>
+    ${TEAMS.map(t => {
+      const rs = shown.filter(r => r.p.team === t);
+      if (!rs.length) return "";
+      return `<tr><td class="tg" colspan="${days.length + 1}" style="color:${t.color}">${esc(t.name)}</td></tr>` + rs.map(r => `<tr><td class="n">${esc(r.p.name)}</td>${days.map(d => {
+        const c = sched(r.p, d);
+        if (c !== "O") return `<td class="c ${c === "N" ? "" : "h-off"}" title="${esc(r.p.name)}, ${short(d)}: ${CODE[c]}"></td>`;
+        let o = status(r.p, d); if (o === "waiting" || o === "future") o = "unchecked";
+        return `<td class="c h-${o}" title="${esc(r.p.name)}, ${short(d)}: ${OUT_LABEL[o]}"></td>`;
+      }).join("")}</tr>`).join("");
+    }).join("")}</table></div></div>`;
+
+  const logs = S.log.filter(x => x.d >= from && x.d <= to && PB[x.id]).slice().reverse();
+  const at = v => { const t = new Date(v); return `${dayShort(iso(t))}, ${pad(t.getHours())}:${pad(t.getMinutes())}`; };
+  h += `<div class="rs"><div class="rs-hd"><div><h2>Tick log</h2><p class="h">Every tap, newest first.</p></div>${logs.length ? `<button class="tool no-print" data-act="logcsv"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download log</button>` : ""}</div>
+    <div class="logcard">${logs.length ? `<div class="lrow hd"><span>Person</span><span>Action</span><span>When</span><span>Team</span><span>For</span></div>` + logs.slice(0, 200).map(x => {
+      const p = PB[x.id];
+      return `<div class="lrow"><span class="who"><span class="av" style="--tc:${p.team.color}">${initials(p.name)}</span>${esc(p.name)}</span><span class="${x.a === "in" || x.a === "all" ? "a-in" : "a-off"}">${LOG_ACT[x.a] || x.a}</span><time>${at(x.at)}</time><span>${esc(p.team.name)}</span><span>${dayShort(x.d)}</span></div>`;
+    }).join("") + (logs.length > 200 ? `<div class="lrow more">Showing the latest 200 of ${logs.length}. Download the log for all of them.</div>` : "") : `<div class="lrow none">Nothing logged in this period yet.</div>`}</div></div>${RULE}`;
+  $("#report").innerHTML = h;
+}
+const LOG_ACT = { in: "Ticked in", all: "Ticked in (whole team)", off: "Unticked", out: "Marked not in" };
+function logCsv() {
+  const q = v => `"${String(v).replace(/"/g, '""')}"`;
+  const lines = [["When", "Person", "Team", "Ticked for", "Action"].map(q).join(",")];
+  S.log.filter(x => PB[x.id]).forEach(x => {
+    const t = new Date(x.at);
+    lines.push([`${iso(t)} ${pad(t.getHours())}:${pad(t.getMinutes())}:${pad(t.getSeconds())}`, PB[x.id].name, PB[x.id].team.name, x.d, LOG_ACT[x.a] || x.a].map(q).join(","));
+  });
+  return lines.join("\r\n");
+}
+function reportText() {
+  const R = REP; if (!R || !R.tot.counted) return "Office Check: nothing ticked yet.";
+  const L = [`Office Check, ${R.rangeTxt}`, `Attendance ${pctTxt(R.tot.rate)}: in on ${R.tot.here} of ${R.tot.counted} counted office days.`, "", "Culprits (missed more days than allowed)"];
+  if (!R.culprits.length) L.push("None.");
+  R.culprits.forEach((r, i) => L.push(`${i + 1}. ${r.p.name} (${r.p.team.name}): ${r.misses.map(x => short(x.d)).join(", ")}. ${r.weeks.map(whyTxt).join(". ")}.`));
+  L.push("", "By team");
+  R.teams.forEach(o => L.push(o.counted ? `${o.t.name}: ${pctTxt(o.rate)} (${o.here} of ${o.counted})` : `${o.t.name}: not ticked yet`));
+  L.push("", "Rule: one missed day is allowed in a full week. None in a week with a public holiday or any day off.");
+  return L.join("\n");
+}
+function download(name, text, type) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type }));
+  a.download = name; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+}
+function reportCsv() {
+  const q = v => `"${String(v).replace(/"/g, '""')}"`;
+  const lines = [["Name", "Team", "Sub-team", "Culprit", "Days due in", "Counted days", "In", "Missed (allowed)", "Missed (over the limit)", "Attendance %", "Days over the limit", "Why"].map(q).join(",")];
+  REP.per.filter(r => r.due > 0).sort((a, b) => b.noshow - a.noshow || a.p.name.localeCompare(b.p.name)).forEach(r => {
+    lines.push([r.p.name, r.p.team.name, r.p.sub, r.noshow ? "Yes" : "No", r.due, r.counted, r.here, r.allowed, r.noshow, r.rate == null ? "" : Math.round(r.rate * 100), r.misses.map(x => short(x.d)).join("; "), r.weeks.map(whyTxt).join("; ")].map(q).join(","));
+  });
+  return lines.join("\r\n");
+}
+
+/* ---------- render ---------- */
+function setView(v) {
+  view = v;
+  $("#vBoard").classList.toggle("on", v === "board"); $("#vReport").classList.toggle("on", v === "report");
+  $("#boardView").classList.toggle("hide", v !== "board"); $("#reportView").classList.toggle("hide", v !== "report");
+  $("#dayHead").classList.toggle("hide", v !== "board");
+  history.replaceState(null, "", v === "report" ? "#culprit-report" : location.pathname + location.search);
+  renderAll(); window.scrollTo(0, 0);
+}
+function renderAll() {
+  renderHeader(); renderTimeline(); renderBoard();
+  if (view === "report") renderReport();
+  showSaved();
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click", e => {
+  const el = e.target.closest("[data-view],[data-range],[data-date],[data-go],[data-act]");
+  if (!el || el.disabled) return;
+  const d = el.dataset;
+  if (d.view) return setView(d.view);
+  if (d.range) { range = d.range; return renderReport(); }
+  if (d.date) return go(d.date);
+  if (d.go) return go(d.go);
+  if (d.act === "tick") {
+    const p = PB[d.id], m = mk(p, cur), on = !(m && m.s === "here");
+    setMark(p, cur, on ? "here" : null);
+    celebrate = on;
+    return renderAll();
+  }
+  if (d.act === "clearpractice") { snap(null); S.marks = {}; S.sched = {}; S.log = []; persist(); renderAll(); return toast("Practice ticks cleared"); }
+  if (d.act === "logcsv") return download(`office-check-log-${REAL_TODAY}.csv`, logCsv(), "text/csv");
+  const team = el.closest(".team");
+  if (team && d.act === "allin") {
+    const t = TEAMS.find(x => x.id === team.dataset.team);
+    snap(cur);
+    const day = S.marks[cur] || (S.marks[cur] = {});
+    let n = 0;
+    t.people.forEach(q => { if (sched(q, cur) === "O" && !day[q.id]) { day[q.id] = { s: "here", t: cur === TODAY || PRACTICE ? nowHM() : "" }; logIt(q, cur, "all"); n++; } });
+    if (!Object.keys(day).length) delete S.marks[cur];
+    persist(); celebrate = true;
+    toast(`${t.name}: ${n} ticked in`); renderAll();
+  }
+});
+$("#undoBtn").addEventListener("click", undo);
+$("#prevDay").addEventListener("click", () => step(-1));
+$("#nextDay").addEventListener("click", () => step(1));
+$("#todayBtn").addEventListener("click", () => go(HOME));
+$("#copyRep").addEventListener("click", async () => {
+  const txt = reportText();
+  try { await navigator.clipboard.writeText(txt); }
+  catch (err) { const ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+  toast("Copied. Paste it into an email or Teams.", false);
+});
+$("#csvRep").addEventListener("click", () => { if (REP) download(`office-check-${REP.from}-to-${REP.to}.csv`, reportCsv(), "text/csv"); });
+$("#printRep").addEventListener("click", () => window.print());
+$("#menuBtn").addEventListener("click", e => { e.stopPropagation(); $("#menuPop").classList.toggle("open"); });
+document.addEventListener("click", e => { if (!e.target.closest(".menu")) $("#menuPop").classList.remove("open"); });
+$("#mExport").addEventListener("click", () => {
+  download(`office-check-backup-${REAL_TODAY}.json`, JSON.stringify({ app: "rmb-office-check", v: 2, exported: new Date().toISOString(), marks: S.marks, sched: S.sched, log: S.log }, null, 1), "application/json");
+  $("#menuPop").classList.remove("open"); toast("Backup downloaded", false);
+});
+$("#mImport").addEventListener("click", () => { $("#menuPop").classList.remove("open"); $("#importFile").click(); });
+$("#importFile").addEventListener("change", async e => {
+  const f = e.target.files[0]; e.target.value = "";
+  if (!f) return;
+  try {
+    const j = JSON.parse(await f.text());
+    if (!j || j.app !== "rmb-office-check" || typeof j.marks !== "object") throw new Error("not a backup");
+    if (!confirm(`Load the backup from ${j.exported ? new Date(j.exported).toLocaleString() : "this file"}? It replaces the ticks in this browser.`)) return;
+    const marks = {};
+    Object.entries(j.marks).forEach(([d, m]) => Object.entries(m).forEach(([id, v]) => { if (PB[id] && (v.s === "here" || v.s === "out")) (marks[d] = marks[d] || {})[id] = { s: v.s, t: v.t || "" }; }));
+    snap(null); S.marks = marks; S.sched = j.sched || {}; S.log = Array.isArray(j.log) ? j.log.filter(x => x && PB[x.id]) : []; persist(); renderAll(); toast("Backup loaded");
+  } catch (err) { alert("That file isn't an Office Check backup."); }
+});
+$("#mClearDay").addEventListener("click", () => {
+  $("#menuPop").classList.remove("open");
+  if (!S.marks[cur]) return toast(`Nothing ticked on ${short(cur)}`, false);
+  snap(cur); Object.keys(S.marks[cur]).forEach(id => logIt(PB[id], cur, "off")); delete S.marks[cur]; persist(); renderAll(); toast(`Ticks for ${short(cur)} cleared`);
+});
+$("#mReset").addEventListener("click", () => {
+  $("#menuPop").classList.remove("open");
+  if (!confirm("Wipe every tick and the log? You can undo straight after.")) return;
+  snap(null); S.marks = {}; S.sched = {}; S.log = []; persist(); renderAll(); toast("Everything cleared");
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") { $("#menuPop").classList.remove("open"); return; }
+  if (e.target.matches("input, textarea") || e.ctrlKey || e.metaKey || e.altKey || view !== "board") return;
+  if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
+  else if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+  else if (e.key.toLowerCase() === "t") $("#todayBtn").click();
+});
+let compact = false, HF = 0, HC = 0, spacer = null;
+function measureHdr() {
+  const h = $("#hdr"); if (compact) return;
+  HF = h.offsetHeight; h.classList.add("compact"); HC = h.offsetHeight; h.classList.remove("compact");
+}
+function onScroll() {
+  const y = window.scrollY, h = $("#hdr");
+  if (!spacer) { spacer = document.createElement("div"); h.parentNode.insertBefore(spacer, h); }
+  if (!HF) measureHdr();
+  const at = Math.max(40, HF - HC);
+  if (!compact && y > at + 4) { spacer.style.height = HF + "px"; compact = true; h.classList.add("compact"); }
+  else if (compact && y < at - 4) { compact = false; h.classList.remove("compact"); spacer.style.height = "0px"; measureHdr(); }
+}
+window.addEventListener("scroll", onScroll, { passive: true });
+window.addEventListener("resize", () => { if (!compact) { HF = 0; } onScroll(); });
+window.addEventListener("load", () => { HF = 0; onScroll(); });
+window.addEventListener("storage", e => {
+  if (e.key !== KEY) return;
+  try { const raw = JSON.parse(e.newValue || "null"); if (raw && raw.marks) { S = { marks: raw.marks, sched: raw.sched || {}, log: Array.isArray(raw.log) ? raw.log : [], updated: raw.updated }; renderAll(); } } catch (err) { /* ignore */ }
+});
+document.addEventListener("visibilitychange", () => { if (!document.hidden && iso(new Date()) !== REAL_TODAY) location.reload(); });
+
+if (location.hash === "#culprit-report") setView("report"); else renderAll();
+</script>
+<script>
+$("#saveBtn").addEventListener("click", () => { persist(); toast("Saved on this device", false); });
+</script>
+</body>
+</html>
