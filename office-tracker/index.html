@@ -17,10 +17,8 @@
   var k = new URLSearchParams(location.search).get("k") || new URLSearchParams(location.hash.slice(1)).get("k");
   try { if (k) localStorage.setItem("oc:k", k); else k = localStorage.getItem("oc:k"); } catch (e) {}
   if (!k) return;
-  document.getElementById("m").remove();
-  var f = document.createElement("iframe");
-  f.src = BASE + "?k=" + encodeURIComponent(k);
-  document.body.appendChild(f);
+  document.getElementById("m").textContent = "Opening...";
+  location.replace(BASE + "?k=" + encodeURIComponent(k));
 })();
 </script>
 </body></html>
