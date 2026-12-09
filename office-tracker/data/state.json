@@ -1,32 +1,8 @@
 {
  "rmb-office-check:practice": {
-  "marks": {
-   "2026-12-14": {
-    "recons-rowan-naidoo": {
-     "s": "here",
-     "t": "16:31"
-    },
-    "recons-sandra-johnson": {
-     "s": "here",
-     "t": "16:31"
-    }
-   }
-  },
+  "marks": {},
   "sched": {},
-  "log": [
-   {
-    "at": "2026-12-09T14:31:17.530Z",
-    "d": "2026-12-14",
-    "id": "recons-rowan-naidoo",
-    "a": "in"
-   },
-   {
-    "at": "2026-12-09T14:31:18.305Z",
-    "d": "2026-12-14",
-    "id": "recons-sandra-johnson",
-    "a": "in"
-   }
-  ],
-  "updated": "2026-12-09T14:31:18.305Z"
+  "log": [],
+  "updated": "2026-12-09T14:32:54.078Z"
  }
 }
