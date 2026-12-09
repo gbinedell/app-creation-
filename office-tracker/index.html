@@ -6,9 +6,9 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Office Check">
 <title>Office Check</title>
-<link rel="apple-touch-icon" href="1-apple-touch-icon.png">
-<link rel="icon" type="image/png" href="1-apple-touch-icon.png">
-<style>html,body{margin:0;height:100%;background:#0b0b0b}iframe{border:0;width:100%;height:100%;display:block}#m{color:#fff;font-family:-apple-system,sans-serif;padding:32px}</style>
+<link rel="apple-touch-icon" href="1-apple-touch-icon.png?v=3">
+<link rel="icon" type="image/png" href="1-apple-touch-icon.png?v=3">
+<style>html,body{margin:0;height:100%;background:#0b0b0b;color:#fff;font-family:-apple-system,sans-serif}#m{padding:40px 28px;text-align:center}img{width:96px;height:96px;border-radius:22px}a.b{display:inline-block;margin-top:18px;background:#FA9D1E;color:#111;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none}p{color:#bbb;line-height:1.5}</style>
 </head><body>
 <div id="m">This page is private. Ask Greg for the private link.</div>
 <script>
@@ -17,8 +17,10 @@
   var k = new URLSearchParams(location.search).get("k") || new URLSearchParams(location.hash.slice(1)).get("k");
   try { if (k) localStorage.setItem("oc:k", k); else k = localStorage.getItem("oc:k"); } catch (e) {}
   if (!k) return;
-  document.getElementById("m").textContent = "Opening...";
-  location.replace(BASE + "?k=" + encodeURIComponent(k));
+  var url = BASE + "?k=" + encodeURIComponent(k);
+  var standalone = window.navigator.standalone === true || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+  if (standalone) { document.getElementById("m").textContent = "Opening..."; location.replace(url); return; }
+  document.getElementById("m").innerHTML = '<img src="1-apple-touch-icon.png?v=3" alt=""><h2>Office Check</h2><p>To get the lion icon: tap Share, then Add to Home Screen, while you are on this page.</p><a class="b" href="' + url + '">Open now</a>';
 })();
 </script>
 </body></html>
