@@ -1,8 +1,52 @@
 {
  "rmb-office-check:practice": {
-  "marks": {},
+  "marks": {
+   "2026-12-17": {
+    "recons-sandra-johnson": {
+     "s": "here",
+     "t": "16:43"
+    },
+    "dataops-mandlajr-nhlapo": {
+     "s": "here",
+     "t": "16:43"
+    },
+    "ssi-letanya-le-roux": {
+     "s": "here",
+     "t": "16:43"
+    },
+    "dumi-abieda": {
+     "s": "here",
+     "t": "16:43"
+    }
+   }
+  },
   "sched": {},
-  "log": [],
-  "updated": "2026-12-09T14:32:54.078Z"
+  "log": [
+   {
+    "at": "2026-12-09T14:43:15.145Z",
+    "d": "2026-12-17",
+    "id": "recons-sandra-johnson",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-09T14:43:17.016Z",
+    "d": "2026-12-17",
+    "id": "dataops-mandlajr-nhlapo",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-09T14:43:18.263Z",
+    "d": "2026-12-17",
+    "id": "ssi-letanya-le-roux",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-09T14:43:19.560Z",
+    "d": "2026-12-17",
+    "id": "dumi-abieda",
+    "a": "in"
+   }
+  ],
+  "updated": "2026-12-09T14:43:19.560Z"
  }
 }
