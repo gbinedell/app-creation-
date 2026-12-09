@@ -1066,7 +1066,66 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden && is
 if (location.hash === "#culprit-report") setView("report"); else renderAll();
 </script>
 <script>
-$("#saveBtn").addEventListener("click", () => { persist(); toast("Saved on this device", false); });
+/* ---------- Save to GitHub (through the save service) ---------- */
+(function () {
+  const RELAY = "https://script.google.com/macros/s/AKfycbxUigwnYHDtlSWDZxBoz0kfqFajq8DVlxwfgUZruiUUdhcFiGcY7evO7Am8Qw615g1W/exec";
+  let dirty = false, busy = false, retry = null;
+  const hm = d => pad(d.getHours()) + ":" + pad(d.getMinutes());
+  function status(txt, warn) { window.__syncText = txt; window.__syncWarn = !!warn; showSaved(); }
+  const origShow = showSaved;
+  showSaved = function () {
+    origShow();
+    if (!window.__syncText) return;
+    const el = $("#saved"); el.className = "saved" + (window.__syncWarn ? " warn" : ""); el.textContent = window.__syncText;
+  };
+  const origPersist = persist;
+  persist = function () { origPersist(); dirty = true; status("Not saved yet, tap Save", true); };
+  function applyRemote(b) {
+    S = { marks: b.marks || {}, sched: b.sched || {}, log: Array.isArray(b.log) ? b.log : [], updated: b.updated || null };
+    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+    dirty = false; renderAll();
+  }
+  function push(manual) {
+    if (busy) return;
+    busy = true; clearTimeout(retry); status("Saving...");
+    const btn = $("#saveBtn"); if (manual) btn.classList.add("busy");
+    const sent = S.updated;
+    fetch(RELAY, { method: "POST", body: JSON.stringify({ key: KEY, state: S }), redirect: "follow" })
+      .then(r => r.json())
+      .then(res => {
+        busy = false; btn.classList.remove("busy");
+        if (res && res.ok) {
+          if (S.updated === sent) dirty = false;
+          status("Saved to GitHub " + hm(new Date())); if (manual) toast("Saved to GitHub", false);
+        } else if (res && res.stale && res.state) {
+          applyRemote(res.state); status("Newer save found, loaded it", true); toast("Someone saved a newer version. Loaded it.", false);
+        } else { throw new Error("rejected"); }
+      })
+      .catch(() => {
+        busy = false; btn.classList.remove("busy");
+        status("Could not save, retrying", true);
+        retry = setTimeout(() => push(false), 15000);
+      });
+  }
+  function pull(first) {
+    if (busy) return;
+    fetch(RELAY + "?action=load&key=" + encodeURIComponent(KEY), { redirect: "follow" })
+      .then(r => r.json())
+      .then(res => {
+        const b = res && res.state;
+        if (!b || !b.marks) { if (first) { if (S.updated) { dirty = true; status("Not saved yet, tap Save", true); } else status("Ready"); } return; }
+        const mine = S.updated || "";
+        if ((b.updated || "") > mine && !dirty) { applyRemote(b); status("Loaded latest from GitHub " + hm(new Date(b.updated))); }
+        else if (mine > (b.updated || "")) { dirty = true; status("Not saved yet, tap Save", true); }
+        else status("Saved to GitHub " + hm(new Date(b.updated)));
+      })
+      .catch(() => { if (first) status("Offline, showing this device's copy", true); });
+  }
+  $("#saveBtn").addEventListener("click", () => push(true));
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) pull(false); });
+  window.addEventListener("online", () => { if (dirty) push(false); });
+  pull(true);
+})();
 </script>
 </body>
 </html>
