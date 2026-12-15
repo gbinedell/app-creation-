@@ -53,5 +53,407 @@
    }
   ],
   "updated": "2026-12-09T14:44:35.258Z"
+ },
+ "rmb-office-check:v2": {
+  "marks": {
+   "2026-12-15": {
+    "recons-rowan-naidoo": {
+     "s": "here",
+     "t": "13:27"
+    },
+    "recons-sandra-johnson": {
+     "s": "here",
+     "t": "13:27"
+    },
+    "recons-haleema-jamal": {
+     "s": "here",
+     "t": "13:27"
+    },
+    "recons-thabani-ndlovu": {
+     "s": "here",
+     "t": "13:27"
+    },
+    "recons-refiloe-mmoledi": {
+     "s": "here",
+     "t": "13:28"
+    },
+    "recons-sinaye-jokiwe": {
+     "s": "here",
+     "t": "13:28"
+    },
+    "recons-blessing-muranda": {
+     "s": "here",
+     "t": "13:29"
+    },
+    "dumi-isabel": {
+     "s": "here",
+     "t": "13:29"
+    },
+    "dumi-tumi": {
+     "s": "here",
+     "t": "13:30"
+    },
+    "dumi-nokwazi": {
+     "s": "here",
+     "t": "13:30"
+    },
+    "dumi-lena": {
+     "s": "here",
+     "t": "13:30"
+    },
+    "dumi-miempie": {
+     "s": "here",
+     "t": "13:30"
+    },
+    "dumi-lillian": {
+     "s": "here",
+     "t": "13:30"
+    },
+    "dumi-sifiso": {
+     "s": "here",
+     "t": "13:31"
+    },
+    "dumi-abieda": {
+     "s": "here",
+     "t": "13:31"
+    },
+    "dumi-portia": {
+     "s": "here",
+     "t": "13:33"
+    },
+    "dataops-charlotte-mills": {
+     "s": "here",
+     "t": "13:34"
+    },
+    "dataops-tania-green": {
+     "s": "here",
+     "t": "13:35"
+    },
+    "dataops-mandlajr-nhlapo": {
+     "s": "here",
+     "t": "13:35"
+    },
+    "dataops-lebo-metseleng": {
+     "s": "here",
+     "t": "13:35"
+    },
+    "dataops-nadia-mcpherson": {
+     "s": "here",
+     "t": "13:35"
+    },
+    "ssi-riana-ward": {
+     "s": "here",
+     "t": "13:35"
+    },
+    "ssi-justine-kutoane": {
+     "s": "here",
+     "t": "13:36"
+    },
+    "ssi-alena-ndlovu": {
+     "s": "here",
+     "t": "13:36"
+    },
+    "ssi-letanya-le-roux": {
+     "s": "here",
+     "t": "13:36"
+    },
+    "nwm-bradley": {
+     "s": "here",
+     "t": "13:36"
+    },
+    "nwm-nelson": {
+     "s": "here",
+     "t": "13:36"
+    },
+    "nwm-fritz": {
+     "s": "here",
+     "t": "13:36"
+    },
+    "nwm-resego": {
+     "s": "here",
+     "t": "13:37"
+    },
+    "pmc-claudelle": {
+     "s": "here",
+     "t": "13:38"
+    },
+    "pmc-londiwe": {
+     "s": "here",
+     "t": "13:38"
+    },
+    "blackops-zanele": {
+     "s": "here",
+     "t": "13:38"
+    },
+    "recons-charlene-govender": {
+     "s": "here",
+     "t": "13:39"
+    },
+    "recons-mishumo-maboko": {
+     "s": "here",
+     "t": "13:39"
+    },
+    "recons-cynthia-sinclair": {
+     "s": "here",
+     "t": "13:39"
+    },
+    "recons-julian-buitendag": {
+     "s": "here",
+     "t": "13:40"
+    },
+    "recons-nagan-pillay": {
+     "s": "here",
+     "t": "13:40"
+    },
+    "dumi-mantsho": {
+     "s": "here",
+     "t": "13:41"
+    }
+   }
+  },
+  "sched": {},
+  "log": [
+   {
+    "at": "2026-12-15T11:27:05.040Z",
+    "d": "2026-12-15",
+    "id": "recons-rowan-naidoo",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:27:07.130Z",
+    "d": "2026-12-15",
+    "id": "recons-sandra-johnson",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:27:07.842Z",
+    "d": "2026-12-15",
+    "id": "recons-haleema-jamal",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:27:18.366Z",
+    "d": "2026-12-15",
+    "id": "recons-thabani-ndlovu",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:28:24.092Z",
+    "d": "2026-12-15",
+    "id": "recons-refiloe-mmoledi",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:28:51.316Z",
+    "d": "2026-12-15",
+    "id": "recons-sinaye-jokiwe",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:29:19.141Z",
+    "d": "2026-12-15",
+    "id": "recons-blessing-muranda",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:29:40.047Z",
+    "d": "2026-12-15",
+    "id": "dumi-isabel",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:30:24.150Z",
+    "d": "2026-12-15",
+    "id": "dumi-tumi",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:30:24.455Z",
+    "d": "2026-12-15",
+    "id": "dumi-nokwazi",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:30:36.163Z",
+    "d": "2026-12-15",
+    "id": "dumi-lena",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:30:43.459Z",
+    "d": "2026-12-15",
+    "id": "dumi-miempie",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:30:54.369Z",
+    "d": "2026-12-15",
+    "id": "dumi-lillian",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:31:08.702Z",
+    "d": "2026-12-15",
+    "id": "dumi-sifiso",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:31:10.117Z",
+    "d": "2026-12-15",
+    "id": "dumi-abieda",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:33:30.800Z",
+    "d": "2026-12-15",
+    "id": "dumi-portia",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:34:53.891Z",
+    "d": "2026-12-15",
+    "id": "dataops-charlotte-mills",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:35:07.380Z",
+    "d": "2026-12-15",
+    "id": "dataops-tania-green",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:35:20.915Z",
+    "d": "2026-12-15",
+    "id": "dataops-mandlajr-nhlapo",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:35:21.795Z",
+    "d": "2026-12-15",
+    "id": "dataops-lebo-metseleng",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:35:25.147Z",
+    "d": "2026-12-15",
+    "id": "dataops-nadia-mcpherson",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:35:58.910Z",
+    "d": "2026-12-15",
+    "id": "ssi-riana-ward",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:36:06.714Z",
+    "d": "2026-12-15",
+    "id": "ssi-justine-kutoane",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:36:07.160Z",
+    "d": "2026-12-15",
+    "id": "ssi-alena-ndlovu",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:36:07.852Z",
+    "d": "2026-12-15",
+    "id": "ssi-letanya-le-roux",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:36:17.478Z",
+    "d": "2026-12-15",
+    "id": "nwm-bradley",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:36:24.373Z",
+    "d": "2026-12-15",
+    "id": "nwm-nelson",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:36:25.454Z",
+    "d": "2026-12-15",
+    "id": "nwm-fritz",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:37:36.277Z",
+    "d": "2026-12-15",
+    "id": "nwm-resego",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:38:22.242Z",
+    "d": "2026-12-15",
+    "id": "pmc-claudelle",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:38:23.417Z",
+    "d": "2026-12-15",
+    "id": "pmc-londiwe",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:38:28.153Z",
+    "d": "2026-12-15",
+    "id": "blackops-zanele",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:39:21.424Z",
+    "d": "2026-12-15",
+    "id": "recons-dineo-sello",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:39:25.006Z",
+    "d": "2026-12-15",
+    "id": "recons-dineo-sello",
+    "a": "off"
+   },
+   {
+    "at": "2026-12-15T11:39:34.249Z",
+    "d": "2026-12-15",
+    "id": "recons-charlene-govender",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:39:41.453Z",
+    "d": "2026-12-15",
+    "id": "recons-mishumo-maboko",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:39:54.517Z",
+    "d": "2026-12-15",
+    "id": "recons-cynthia-sinclair",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:40:02.917Z",
+    "d": "2026-12-15",
+    "id": "recons-julian-buitendag",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:40:16.028Z",
+    "d": "2026-12-15",
+    "id": "recons-nagan-pillay",
+    "a": "in"
+   },
+   {
+    "at": "2026-12-15T11:41:54.547Z",
+    "d": "2026-12-15",
+    "id": "dumi-mantsho",
+    "a": "in"
+   }
+  ],
+  "updated": "2026-12-15T11:41:54.548Z"
  }
 }
